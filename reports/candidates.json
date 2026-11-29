@@ -1,18 +1,18 @@
 {
-  "date": "2026-11-26",
+  "date": "2026-11-29",
   "env": {
     "env": "github-actions",
-    "runner": "45748751942",
+    "runner": "46213302083",
     "proxy": false,
-    "generated": "2026-11-26 03:25:24 UTC"
+    "generated": "2026-11-29 01:54:54 UTC"
   },
-  "baseline_sites": 1483,
-  "candidates_found": 214,
+  "baseline_sites": 1490,
+  "candidates_found": 220,
   "candidates_evaluated": 80,
   "candidates_usable": 6,
   "candidates_failed": 74,
   "min_new_sites": 3,
-  "elapsed_sec": 16.6,
+  "elapsed_sec": 19.7,
   "candidates": [
     {
       "url": "https://dxawi.github.io/0/0.json",
@@ -44,10 +44,10 @@
         "Zhou-Li-Bin/Tvbox-QingNing"
       ],
       "ok": true,
-      "sites": 46,
-      "new_sites": 25,
+      "sites": 48,
+      "new_sites": 35,
       "new_cms": 3,
-      "lives": 10,
+      "lives": 7,
       "parses": 0
     },
     {
@@ -89,6 +89,14 @@
   ],
   "failed_sample": [
     {
+      "url": "http://hz752.love:63/tk.json",
+      "sources": [
+        "scovis/TVBox"
+      ],
+      "ok": false,
+      "reason": "HTTP 0 / 非 TVBox 配置"
+    },
+    {
       "url": "http://meowtv.top/tv",
       "sources": [
         "Zhou-Li-Bin/Tvbox-QingNing"
@@ -105,15 +113,7 @@
       "reason": "HTTP 0 / 非 TVBox 配置"
     },
     {
-      "url": "http://hz752.love:63/tk.json",
-      "sources": [
-        "scovis/TVBox"
-      ],
-      "ok": false,
-      "reason": "HTTP 0 / 非 TVBox 配置"
-    },
-    {
-      "url": "http://tt.iitvba.com/vip/tv.json",
+      "url": "http://ok321.top/ok",
       "sources": [
         "Zhou-Li-Bin/Tvbox-QingNing"
       ],
@@ -121,7 +121,7 @@
       "reason": "HTTP 0 / 非 TVBox 配置"
     },
     {
-      "url": "http://ok321.top/ok",
+      "url": "http://tt.iitvba.com/vip/tv.json",
       "sources": [
         "Zhou-Li-Bin/Tvbox-QingNing"
       ],
@@ -145,7 +145,7 @@
       "reason": "HTTP 0 / 非 TVBox 配置"
     },
     {
-      "url": "http://cdn.qiaoji8.com/tvbox.json",
+      "url": "http://pt.sxtv.top:66/sx.json",
       "sources": [
         "Zhou-Li-Bin/Tvbox-QingNing"
       ],
@@ -169,23 +169,7 @@
       "reason": "HTTP 0 / 非 TVBox 配置"
     },
     {
-      "url": "http://pt.sxtv.top:66/sx.json",
-      "sources": [
-        "Zhou-Li-Bin/Tvbox-QingNing"
-      ],
-      "ok": false,
-      "reason": "HTTP 0 / 非 TVBox 配置"
-    },
-    {
-      "url": "http://www.fish2018.us.kg/p/jsm.json",
-      "sources": [
-        "Zhou-Li-Bin/Tvbox-QingNing"
-      ],
-      "ok": false,
-      "reason": "HTTP 0 / 非 TVBox 配置"
-    },
-    {
-      "url": "http://tv.laohu.cool/tvbox.json",
+      "url": "http://cdn.qiaoji8.com/tvbox.json",
       "sources": [
         "Zhou-Li-Bin/Tvbox-QingNing"
       ],
@@ -201,6 +185,14 @@
       "reason": "HTTP 404 / 非 TVBox 配置"
     },
     {
+      "url": "http://tv.laohu.cool/tvbox.json",
+      "sources": [
+        "Zhou-Li-Bin/Tvbox-QingNing"
+      ],
+      "ok": false,
+      "reason": "HTTP 0 / 非 TVBox 配置"
+    },
+    {
       "url": "http://tv.nxog.top/m/",
       "sources": [
         "noimank多仓",
@@ -208,6 +200,14 @@
       ],
       "ok": false,
       "reason": "HTTP 403 / 非 TVBox 配置"
+    },
+    {
+      "url": "http://www.fish2018.us.kg/p/jsm.json",
+      "sources": [
+        "Zhou-Li-Bin/Tvbox-QingNing"
+      ],
+      "ok": false,
+      "reason": "HTTP 0 / 非 TVBox 配置"
     },
     {
       "url": "http://www.饭太硬.cc/tv",

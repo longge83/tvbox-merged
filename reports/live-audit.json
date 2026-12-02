@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "env": {
     "env": "github-actions",
-    "runner": "46613546199",
+    "runner": "46919682701",
     "proxy": false,
-    "generated": "2026-12-01 09:11:07 UTC"
+    "generated": "2026-12-02 15:53:56 UTC"
   },
   "sources": [
     {
       "name": "live · epg.pw",
       "url": "https://epg.pw/test_channels.m3u",
       "status": 200,
-      "chans": 1787,
-      "sec": 0.1,
+      "chans": 2099,
+      "sec": 0.3,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 1,
@@ -47,7 +47,7 @@
       "url": "https://szyyds.cn/tv/live/x.txt",
       "status": 200,
       "chans": 6641,
-      "sec": 3.3,
+      "sec": 6.3,
       "ad": 1,
       "ad_ratio": 0.0,
       "reuse": 7,
@@ -65,7 +65,7 @@
       "url": "http://m.szyyds.cn/api.php?token=8664f352657e8b13585bcf0f84fc3512",
       "status": 200,
       "chans": 20,
-      "sec": 1.1,
+      "sec": 1.2,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 1,
@@ -82,12 +82,12 @@
       "name": "自动更新",
       "url": "https://z.szyyds.cn/iptv",
       "status": 200,
-      "chans": 278,
-      "sec": 1.5,
+      "chans": 208,
+      "sec": 1.6,
       "ad": 1,
-      "ad_ratio": 0.004,
+      "ad_ratio": 0.005,
       "reuse": 2,
-      "reuse_url": "http://110.72.64.237:808/hls/54/index.m3u8",
+      "reuse_url": "http://110.72.71.182:808/hls/54/index.m3u8",
       "playable": null,
       "err": "",
       "current": true,
@@ -101,7 +101,7 @@
       "url": "https://szyyds.cn/tv/live/yy.txt",
       "status": 200,
       "chans": 42285,
-      "sec": 9.9,
+      "sec": 11.4,
       "ad": 17,
       "ad_ratio": 0.0,
       "reuse": 7,
@@ -204,7 +204,7 @@
       "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
       "status": 403,
       "chans": 0,
-      "sec": 0.1,
+      "sec": 0.3,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 0,
@@ -221,7 +221,7 @@
       "url": "http://193.123.86.190:14888/TV/iptv.php",
       "status": 200,
       "chans": 188,
-      "sec": 0.7,
+      "sec": 0.5,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 2,
@@ -238,12 +238,12 @@
       "name": "📡咪咕直播",
       "url": "http://139.224.44.53:1234",
       "status": 200,
-      "chans": 435,
-      "sec": 1.0,
-      "ad": 1,
-      "ad_ratio": 0.002,
+      "chans": 449,
+      "sec": 1.2,
+      "ad": 2,
+      "ad_ratio": 0.004,
       "reuse": 3,
-      "reuse_url": "http://139.224.44.53:1234/969904804",
+      "reuse_url": "http://139.224.44.53:1234/969876646",
       "playable": null,
       "err": "",
       "current": true,
@@ -257,7 +257,7 @@
       "url": "http://psp1000.asuscomm.com:1234",
       "status": 0,
       "chans": 0,
-      "sec": 25.1,
+      "sec": 25.2,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 0,
@@ -273,12 +273,12 @@
       "name": "📡咪咕直播3",
       "url": "http://117.72.81.53:3000",
       "status": 200,
-      "chans": 435,
+      "chans": 448,
       "sec": 1.4,
-      "ad": 1,
-      "ad_ratio": 0.002,
+      "ad": 2,
+      "ad_ratio": 0.004,
       "reuse": 3,
-      "reuse_url": "http://117.72.81.53:3000/969904804",
+      "reuse_url": "http://117.72.81.53:3000/969876646",
       "playable": null,
       "err": "",
       "current": true,
@@ -291,12 +291,12 @@
       "name": "📡虎牙",
       "url": "https://sub.ottiptv.cc/huyayqk.m3u",
       "status": 200,
-      "chans": 1091,
-      "sec": 0.4,
+      "chans": 1076,
+      "sec": 0.5,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 2,
-      "reuse_url": "https://mursor.ottiptv.cc/huya/29581116",
+      "reuse_url": "https://mursor.ottiptv.cc/huya/24314165",
       "playable": null,
       "err": "",
       "current": true,
@@ -310,7 +310,7 @@
       "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
       "status": 200,
       "chans": 915,
-      "sec": 0.3,
+      "sec": 0.4,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 1,
@@ -327,8 +327,8 @@
       "name": "📡YY",
       "url": "https://sub.ottiptv.cc/yylunbo.m3u",
       "status": 200,
-      "chans": 530,
-      "sec": 0.3,
+      "chans": 535,
+      "sec": 0.9,
       "ad": 2,
       "ad_ratio": 0.004,
       "reuse": 1,
@@ -345,12 +345,12 @@
       "name": "📡BL",
       "url": "https://sub.ottiptv.cc/bililive.m3u",
       "status": 200,
-      "chans": 795,
-      "sec": 0.3,
+      "chans": 688,
+      "sec": 0.4,
       "ad": 2,
       "ad_ratio": 0.003,
-      "reuse": 1,
-      "reuse_url": "https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/time/time.mp4",
+      "reuse": 2,
+      "reuse_url": "https://mursor.ottiptv.cc/bilibili/25745759",
       "playable": null,
       "err": "",
       "current": true,
@@ -364,7 +364,7 @@
       "url": "http://xhztv.top/xhz/live.txt",
       "status": 200,
       "chans": 2422,
-      "sec": 0.1,
+      "sec": 0.4,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 3,
@@ -382,7 +382,7 @@
       "url": "https://mpimg.cn/down.php/caac7a6dae8f835257a11e7a11291bf2.txt",
       "status": 200,
       "chans": 0,
-      "sec": 0.9,
+      "sec": 0.4,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 0,
@@ -400,7 +400,7 @@
       "url": "http://home.jundie.top:81/Cat/tv/live.txt",
       "status": 404,
       "chans": 0,
-      "sec": 1.7,
+      "sec": 0.8,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 0,
@@ -416,8 +416,8 @@
       "name": "vbskycn/iptv4",
       "url": "https://live.zbds.top/tv/iptv4.m3u",
       "status": 200,
-      "chans": 326,
-      "sec": 0.3,
+      "chans": 333,
+      "sec": 1.2,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 2,
@@ -453,7 +453,7 @@
       "url": "https://github.moeyy.xyz/https://raw.githubusercontent.com/dxawi/0/main/tvlive.txt",
       "status": 0,
       "chans": 0,
-      "sec": 0.2,
+      "sec": 0.3,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 0,
@@ -488,7 +488,7 @@
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/tvboxtv.txt",
       "status": 200,
       "chans": 1391,
-      "sec": 0.3,
+      "sec": 0.1,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 1,
@@ -523,7 +523,7 @@
       "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/list.txt",
       "status": 200,
       "chans": 202,
-      "sec": 0.3,
+      "sec": 0.0,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 1,
@@ -541,7 +541,7 @@
       "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/libs/tv/tvlive.txt",
       "status": 404,
       "chans": 0,
-      "sec": 0.3,
+      "sec": 0.1,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 0,
@@ -585,7 +585,7 @@
       "current": true,
       "shell": 0,
       "henan_total": 3,
-      "henan_ok": 1,
+      "henan_ok": 2,
       "verdict": "河南可播"
     },
     {
@@ -603,7 +603,7 @@
       "current": true,
       "shell": 0,
       "henan_total": 175,
-      "henan_ok": 8,
+      "henan_ok": 7,
       "verdict": "河南可播"
     },
     {
@@ -966,23 +966,6 @@
     },
     {
       "ch": "[BD]河南卫视",
-      "url": "https://stream1.freetv.fun/7331faf4032e9de329e2c041cd9fa6f95fad0683ef1937a7bbbb76322856b9eb.m3u8",
-      "group": "綜合",
-      "hits": 1,
-      "srcs": [
-        "live · epg.pw"
-      ],
-      "ok": false,
-      "kind": "dead",
-      "detail": "HTTP0",
-      "rk": [
-        9,
-        3,
-        -1
-      ]
-    },
-    {
-      "ch": "[BD]河南卫视",
       "url": "https://stream1.freetv.fun/cae48024728a173bd9ced7f377e7e520da7a8df590a26a325e46e79d9b7b21e2.m3u8",
       "group": "綜合",
       "hits": 1,
@@ -1000,7 +983,7 @@
     },
     {
       "ch": "[BD]河南卫视",
-      "url": "https://stream1.freetv.fun/fecfeaf52722969c8ae4de25d50069656b841053e6927e441f392f2d4dd42bd1.ctv",
+      "url": "https://stream1.freetv.fun/3f924dd8991e62f51321ff8ace4be7c1d0e7985af6e76c0327cfb916d440598d.m3u8",
       "group": "綜合",
       "hits": 1,
       "srcs": [
@@ -1011,7 +994,24 @@
       "detail": "HTTP0",
       "rk": [
         9,
-        5,
+        3,
+        -1
+      ]
+    },
+    {
+      "ch": "[BD]河南卫视",
+      "url": "https://stream1.freetv.fun/f64729f80423b183cd5c5e3d93c57732416de2210609891cb7a2438c04742745.m3u8",
+      "group": "綜合",
+      "hits": 1,
+      "srcs": [
+        "live · epg.pw"
+      ],
+      "ok": false,
+      "kind": "dead",
+      "detail": "HTTP0",
+      "rk": [
+        9,
+        3,
         -1
       ]
     },
@@ -1357,7 +1357,7 @@
     },
     {
       "ch": "河南卫视",
-      "url": "http://101.18.28.97:808/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "url": "http://175.8.214.163:9002/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0",
       "group": "IPTV",
       "hits": 1,
       "srcs": [
@@ -1499,11 +1499,11 @@
       "srcs": [
         "jn950/holive"
       ],
-      "ok": false,
-      "kind": "dead",
-      "detail": "分片 HTTP404",
+      "ok": true,
+      "kind": "hls",
+      "detail": "分片真码流",
       "rk": [
-        9,
+        0,
         3,
         -1
       ]
@@ -1671,7 +1671,7 @@
       ],
       "ok": false,
       "kind": "dead",
-      "detail": "HTTP404",
+      "detail": "HTTP0",
       "rk": [
         9,
         1,
@@ -3013,8 +3013,8 @@
         "kimwang/白名单"
       ],
       "ok": false,
-      "kind": "web",
-      "detail": "返回网页",
+      "kind": "dead",
+      "detail": "HTTP0",
       "rk": [
         9,
         5,
@@ -3455,8 +3455,8 @@
         "kimwang/白名单"
       ],
       "ok": false,
-      "kind": "dead",
-      "detail": "HTTP0",
+      "kind": "web",
+      "detail": "返回网页",
       "rk": [
         9,
         5,
@@ -3540,8 +3540,8 @@
         "kimwang/白名单"
       ],
       "ok": false,
-      "kind": "web",
-      "detail": "返回网页",
+      "kind": "dead",
+      "detail": "HTTP0",
       "rk": [
         9,
         5,
@@ -3829,8 +3829,8 @@
         "kimwang/白名单"
       ],
       "ok": false,
-      "kind": "dead",
-      "detail": "HTTP0",
+      "kind": "web",
+      "detail": "返回网页",
       "rk": [
         9,
         5,
@@ -4049,11 +4049,11 @@
       "srcs": [
         "kimwang/白名单"
       ],
-      "ok": true,
-      "kind": "hls",
-      "detail": "分片真码流",
+      "ok": false,
+      "kind": "dead",
+      "detail": "分片 HTTP404",
       "rk": [
-        0,
+        9,
         0,
         -1
       ]
@@ -4196,7 +4196,7 @@
     },
     {
       "ch": "河南卫视高清",
-      "url": "http://110.72.64.237:808/hls/49/index.m3u8",
+      "url": "http://110.72.71.182:808/hls/49/index.m3u8",
       "group": "IPTV",
       "hits": 1,
       "srcs": [
@@ -4606,5 +4606,5 @@
   "henan_playable": 11,
   "henan_main_playable": 10,
   "henan_list_lines": 8,
-  "elapsed": 87.4
+  "elapsed": 90.2
 }

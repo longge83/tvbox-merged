@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-05",
+  "commit": "9e2452e384748edd1d39a405cbb37f7d748237dc",
+  "env": {
+    "env": "github-actions",
+    "runner": "47465740998",
+    "proxy": false,
+    "generated": "2026-12-05 02:11:45 UTC"
+  },
+  "files": {
+    "tvbox-full-homefirst.json": {
+      "sha256": "fe8c39c5f7c02e3d",
+      "bytes": 448415,
+      "sites": 1498
+    },
+    "tvbox-lite-homefirst.json": {
+      "sha256": "3e2aea76de09a54b",
+      "bytes": 177731,
+      "sites": 553
+    },
+    "tvbox-network-homefirst.json": {
+      "sha256": "3e64c6221e8bb2e2",
+      "bytes": 31580,
+      "sites": 47
+    },
+    "tvbox-home.json": {
+      "sha256": "927ef51fda635c86",
+      "bytes": 165961,
+      "sites": 442
+    },
+    "tvbox.json": {
+      "sha256": "85fa3e28d557770e",
+      "bytes": 448007,
+      "sites": 1498
+    },
+    "tvbox-lite.json": {
+      "sha256": "fca496566926e122",
+      "bytes": 177354,
+      "sites": 553
+    },
+    "tvbox-network.json": {
+      "sha256": "7010a8903ab514d8",
+      "bytes": 31218,
+      "sites": 47
+    },
+    "tvbox-quality.json": {
+      "sha256": "e9b2483366f0ba89",
+      "bytes": 110209,
+      "sites": 223
+    },
+    "tvbox-cn-fast.json": {
+      "sha256": "8f72a5ea6bf9d439",
+      "bytes": 24271,
+      "sites": 31
+    },
+    "tvbox-stable7.json": {
+      "sha256": "db2c9bf7c2a52eae",
+      "bytes": 119273,
+      "sites": 319
+    }
+  },
+  "assert_passed": true,
+  "assert_pass_streak": 0,
+  "play_rate": 0.0952,
+  "false_kill_rate": 0.32,
+  "sources_failed": [
+    "clun"
+  ]
+}

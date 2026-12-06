@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "env": {
     "env": "github-actions",
-    "runner": "47465740998",
+    "runner": "47592534868",
     "proxy": false,
-    "generated": "2026-12-05 02:11:45 UTC"
+    "generated": "2026-12-06 01:23:43 UTC"
   },
   "versions": [
     {
       "file": "tvbox-quality.json",
       "label": "精播版",
       "note": "只留实测可播 / 首页实测有影片的节点，宁缺毋滥",
-      "sites": 223,
+      "sites": 219,
       "home_first": null,
-      "bytes": 110209,
+      "bytes": 107325,
       "cdn": "https://cdn.jsdelivr.net/gh/longge83/tvbox-merged@main/tvbox-quality.json",
       "mirror": "https://fastly.jsdelivr.net/gh/longge83/tvbox-merged@main/tvbox-quality.json",
       "pages": "https://longge83.github.io/tvbox-merged/tvbox-quality.json"
@@ -24,7 +24,7 @@
       "note": "国内直连、无 spider jar、最多取前 120 个，老盒子开屏最快",
       "sites": 31,
       "home_first": null,
-      "bytes": 24271,
+      "bytes": 24811,
       "cdn": "https://cdn.jsdelivr.net/gh/longge83/tvbox-merged@main/tvbox-cn-fast.json",
       "mirror": "https://fastly.jsdelivr.net/gh/longge83/tvbox-merged@main/tvbox-cn-fast.json",
       "pages": "https://longge83.github.io/tvbox-merged/tvbox-cn-fast.json"
@@ -33,9 +33,9 @@
       "file": "tvbox-stable7.json",
       "label": "7 天稳定版",
       "note": "近 7 天多次可用且当前无连败，不追新源、不随上游抖动",
-      "sites": 319,
+      "sites": 327,
       "home_first": null,
-      "bytes": 119273,
+      "bytes": 124391,
       "cdn": "https://cdn.jsdelivr.net/gh/longge83/tvbox-merged@main/tvbox-stable7.json",
       "mirror": "https://fastly.jsdelivr.net/gh/longge83/tvbox-merged@main/tvbox-stable7.json",
       "pages": "https://longge83.github.io/tvbox-merged/tvbox-stable7.json"
@@ -44,9 +44,9 @@
       "file": "tvbox-full-homefirst.json",
       "label": "全量 + 首页优先",
       "note": "功能最全，推荐桌面/高性能盒子",
-      "sites": 1498,
-      "home_first": 442,
-      "bytes": 448415,
+      "sites": 1497,
+      "home_first": 441,
+      "bytes": 447221,
       "cdn": "https://cdn.jsdelivr.net/gh/longge83/tvbox-merged@main/tvbox-full-homefirst.json",
       "mirror": "https://fastly.jsdelivr.net/gh/longge83/tvbox-merged@main/tvbox-full-homefirst.json",
       "pages": "https://longge83.github.io/tvbox-merged/tvbox-full-homefirst.json"
@@ -68,7 +68,7 @@
       "note": "不依赖境外代码托管，国内直连最稳",
       "sites": 47,
       "home_first": 18,
-      "bytes": 31580,
+      "bytes": 31595,
       "cdn": "https://cdn.jsdelivr.net/gh/longge83/tvbox-merged@main/tvbox-network-homefirst.json",
       "mirror": "https://fastly.jsdelivr.net/gh/longge83/tvbox-merged@main/tvbox-network-homefirst.json",
       "pages": "https://longge83.github.io/tvbox-merged/tvbox-network-homefirst.json"
@@ -77,9 +77,9 @@
       "file": "tvbox-home.json",
       "label": "首页版",
       "note": "只保留能出主界面推荐的节点",
-      "sites": 442,
+      "sites": 441,
       "home_first": null,
-      "bytes": 165961,
+      "bytes": 164767,
       "cdn": "https://cdn.jsdelivr.net/gh/longge83/tvbox-merged@main/tvbox-home.json",
       "mirror": "https://fastly.jsdelivr.net/gh/longge83/tvbox-merged@main/tvbox-home.json",
       "pages": "https://longge83.github.io/tvbox-merged/tvbox-home.json"
@@ -88,9 +88,9 @@
       "file": "tvbox.json",
       "label": "全量（原序）",
       "note": "全部节点，原始顺序",
-      "sites": 1498,
+      "sites": 1497,
       "home_first": null,
-      "bytes": 448007,
+      "bytes": 446813,
       "cdn": "https://cdn.jsdelivr.net/gh/longge83/tvbox-merged@main/tvbox.json",
       "mirror": "https://fastly.jsdelivr.net/gh/longge83/tvbox-merged@main/tvbox.json",
       "pages": "https://longge83.github.io/tvbox-merged/tvbox.json"
@@ -112,7 +112,7 @@
       "note": "仅国内直连友好站点",
       "sites": 47,
       "home_first": null,
-      "bytes": 31218,
+      "bytes": 31233,
       "cdn": "https://cdn.jsdelivr.net/gh/longge83/tvbox-merged@main/tvbox-network.json",
       "mirror": "https://fastly.jsdelivr.net/gh/longge83/tvbox-merged@main/tvbox-network.json",
       "pages": "https://longge83.github.io/tvbox-merged/tvbox-network.json"
@@ -212,7 +212,7 @@
     {
       "tag": "qist/ds",
       "added": 1,
-      "dup": 146,
+      "dup": 145,
       "note": "ok",
       "failed": false,
       "fail_streak": 0,
@@ -229,7 +229,7 @@
     },
     {
       "tag": "qist/jsm",
-      "added": 122,
+      "added": 121,
       "dup": 24,
       "note": "ok",
       "failed": false,
@@ -278,8 +278,8 @@
     "clun"
   ],
   "home_grades": {
+    "likely": 423,
     "unknown": 666,
-    "likely": 424,
     "fail": 390,
     "ok": 18
   },
@@ -288,13 +288,13 @@
     "sampled": 21,
     "list_rate": 0.9048,
     "detail_rate": 0.9048,
-    "play_rate": 0.0952,
+    "play_rate": 0.1905,
     "search_rate": 0.7619,
-    "playable": 2,
-    "parses_alive_rate": 0.65,
+    "playable": 4,
+    "parses_alive_rate": 0.4,
     "parses_total": 93
   },
-  "false_kill_rate": 0.32,
+  "false_kill_rate": 0.26,
   "assert_passed": true,
   "assert_ran": true,
   "assert_pass_streak": 0,
@@ -321,7 +321,7 @@
       "jar_health": "success",
       "regression": "failure"
     },
-    "run_id": "47465740998"
+    "run_id": "47592534868"
   },
   "stable": {
     "tag": "stable-20261110",
@@ -330,19 +330,6 @@
     "deprecated_reason": "早期格式：lives.type 混有整数与 null、sites.ext 含对象，新版影视仓导入会报 IllegalStateException / 配置取得失败"
   },
   "trend": [
-    {
-      "date": "2026-11-21",
-      "sites": 1579,
-      "lite": 550,
-      "network": 43,
-      "home_sites": 448,
-      "home_ok": 19,
-      "play_rate": 0.1364,
-      "false_kill_rate": 0.26,
-      "sources_ok": 16,
-      "assert_passed": true,
-      "degraded": true
-    },
     {
       "date": "2026-11-22",
       "sites": 1576,
@@ -511,6 +498,19 @@
       "sources_ok": 16,
       "assert_passed": true,
       "degraded": true
+    },
+    {
+      "date": "2026-12-06",
+      "sites": 1504,
+      "lite": 557,
+      "network": 49,
+      "home_sites": 441,
+      "home_ok": 18,
+      "play_rate": 0.1905,
+      "false_kill_rate": 0.26,
+      "sources_ok": 16,
+      "assert_passed": true,
+      "degraded": true
     }
   ],
   "dedupe": {
@@ -525,10 +525,10 @@
     {
       "label": "全量版",
       "file": "tvbox.json",
-      "keys": 371,
+      "keys": 370,
       "content_dup": 0,
       "client_norm": 806,
-      "ext": 183,
+      "ext": 182,
       "names": 557,
       "parse_renamed": 10,
       "parse_capped": 0,
@@ -587,8 +587,8 @@
   },
   "live": {
     "ran": true,
-    "henan_playable": 10,
-    "henan_main": 9,
+    "henan_playable": 13,
+    "henan_main": 12,
     "list_lines": 7,
     "list_exists": true,
     "sources_total": 35,
@@ -598,17 +598,17 @@
       {
         "name": "kimwang/白名单",
         "url": "https://raw.githubusercontent.com/kimwang1978/collect-txt/main/assets/blacklist1/whitelist_auto_tv.txt",
-        "ok": 7
+        "ok": 9
+      },
+      {
+        "name": "自动更新",
+        "url": "https://z.szyyds.cn/iptv",
+        "ok": 2
       },
       {
         "name": "jn950/holive",
         "url": "https://raw.githubusercontent.com/jn950/live/main/tv/holive.m3u",
         "ok": 2
-      },
-      {
-        "name": "自动更新",
-        "url": "https://z.szyyds.cn/iptv",
-        "ok": 1
       }
     ],
     "blocklist": 1

@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "env": {
     "env": "github-actions",
-    "runner": "47592534868",
+    "runner": "47729870149",
     "proxy": false,
-    "generated": "2026-12-06 01:23:42 UTC"
+    "generated": "2026-12-07 01:37:14 UTC"
   },
   "passed": false,
   "total": 47,
@@ -76,7 +76,7 @@
       "origin": "第一轮：csp 爬虫节点没有 jar",
       "title": "csp 站点缺 jar 比例不超过 30%",
       "ok": true,
-      "detail": "278/943 个 csp 站点缺 jar（上游本身可能没写，阈值 30%）",
+      "detail": "278/942 个 csp 站点缺 jar（上游本身可能没写，阈值 30%）",
       "critical": true
     },
     {
@@ -256,7 +256,7 @@
       "origin": "每日保险丝结果",
       "title": "当日回归断言已通过",
       "ok": true,
-      "detail": "date=2026-12-06 / passed=True，30 项检查，失败 []",
+      "detail": "date=2026-12-07 / passed=True，30 项检查，失败 []",
       "critical": true
     },
     {

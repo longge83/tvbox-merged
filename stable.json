@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "tag": "stable-20261110",
   "commit": "4e83a87b598085073d6541458a7f71d859ad2d9d",
   "repo": "dimogu/tvbox-merged",
@@ -54,7 +54,7 @@
   ],
   "rollback_hint": "python scripts/stable.py --rollback <上一个 tag>",
   "readme": "把 files.<版本>.cdn 整行粘进 TVBox 配置地址即可；tag 固定，内容永不变化",
-  "last_check_commit": "b65007f56f5d8ed230db9d24f3dc925de2abbe07",
+  "last_check_commit": "1f95ed57e5c84b75547c698f96ea5812c48c9a64",
   "deprecated": {
     "stable-20261110": "早期格式：lives.type 混有整数与 null、sites.ext 含对象，新版影视仓导入会报 IllegalStateException / 配置取得失败"
   }

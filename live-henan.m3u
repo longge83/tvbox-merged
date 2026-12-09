@@ -12,4 +12,6 @@ http://123.149.237.211:9003/hls/22/index.m3u8
 #EXTINF:-1 tvg-name="河南卫视" group-title="河南",河南卫视·6
 http://116.228.170.214:9003/hls/35/index.m3u8
 #EXTINF:-1 tvg-name="河南卫视高清" group-title="河南",河南卫视高清
-http://110.72.64.79:808/hls/49/index.m3u8
+http://110.72.79.28:808/hls/49/index.m3u8
+#EXTINF:-1 tvg-name="河南都市" group-title="河南",河南都市
+http://zzssw01.55555.io:9901/tsfile/live/1002_1.m3u8

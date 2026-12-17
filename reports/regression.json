@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "env": {
     "env": "github-actions",
-    "runner": "49759221031",
+    "runner": "49948404259",
     "proxy": false,
-    "generated": "2026-12-16 09:04:47 UTC"
+    "generated": "2026-12-17 01:15:55 UTC"
   },
   "passed": false,
   "total": 47,
@@ -256,7 +256,7 @@
       "origin": "每日保险丝结果",
       "title": "当日回归断言已通过",
       "ok": true,
-      "detail": "date=2026-12-16 / passed=True，30 项检查，失败 []",
+      "detail": "date=2026-12-17 / passed=True，30 项检查，失败 []",
       "critical": true
     },
     {

@@ -2,18 +2,18 @@
   "date": "2026-12-23",
   "env": {
     "env": "github-actions",
-    "runner": "51213400871",
+    "runner": "51216510766",
     "proxy": false,
-    "generated": "2026-12-23 01:01:28 UTC"
+    "generated": "2026-12-23 01:19:28 UTC"
   },
   "versions": [
     {
       "file": "tvbox-quality.json",
       "label": "精播版",
       "note": "只留实测可播 / 首页实测有影片的节点，宁缺毋滥",
-      "sites": 259,
+      "sites": 258,
       "home_first": null,
-      "bytes": 115505,
+      "bytes": 117042,
       "cdn": "https://cdn.jsdelivr.net/gh/longge83/tvbox-merged@main/tvbox-quality.json",
       "mirror": "https://fastly.jsdelivr.net/gh/longge83/tvbox-merged@main/tvbox-quality.json",
       "pages": "https://longge83.github.io/tvbox-merged/tvbox-quality.json"
@@ -24,7 +24,7 @@
       "note": "国内直连、无 spider jar、最多取前 120 个，老盒子开屏最快",
       "sites": 51,
       "home_first": null,
-      "bytes": 28676,
+      "bytes": 29457,
       "cdn": "https://cdn.jsdelivr.net/gh/longge83/tvbox-merged@main/tvbox-cn-fast.json",
       "mirror": "https://fastly.jsdelivr.net/gh/longge83/tvbox-merged@main/tvbox-cn-fast.json",
       "pages": "https://longge83.github.io/tvbox-merged/tvbox-cn-fast.json"
@@ -33,9 +33,9 @@
       "file": "tvbox-stable7.json",
       "label": "7 天稳定版",
       "note": "近 7 天多次可用且当前无连败，不追新源、不随上游抖动",
-      "sites": 357,
+      "sites": 350,
       "home_first": null,
-      "bytes": 123407,
+      "bytes": 121910,
       "cdn": "https://cdn.jsdelivr.net/gh/longge83/tvbox-merged@main/tvbox-stable7.json",
       "mirror": "https://fastly.jsdelivr.net/gh/longge83/tvbox-merged@main/tvbox-stable7.json",
       "pages": "https://longge83.github.io/tvbox-merged/tvbox-stable7.json"
@@ -45,7 +45,7 @@
       "label": "全量 + 首页优先",
       "note": "功能最全，推荐桌面/高性能盒子",
       "sites": 1482,
-      "home_first": 475,
+      "home_first": 474,
       "bytes": 419983,
       "cdn": "https://cdn.jsdelivr.net/gh/longge83/tvbox-merged@main/tvbox-full-homefirst.json",
       "mirror": "https://fastly.jsdelivr.net/gh/longge83/tvbox-merged@main/tvbox-full-homefirst.json",
@@ -56,7 +56,7 @@
       "label": "精简 + 首页优先",
       "note": "不依赖 spider jar，低性能盒子首选",
       "sites": 515,
-      "home_first": 38,
+      "home_first": 37,
       "bytes": 149251,
       "cdn": "https://cdn.jsdelivr.net/gh/longge83/tvbox-merged@main/tvbox-lite-homefirst.json",
       "mirror": "https://fastly.jsdelivr.net/gh/longge83/tvbox-merged@main/tvbox-lite-homefirst.json",
@@ -67,8 +67,8 @@
       "label": "网络优化 + 首页优先",
       "note": "不依赖境外代码托管，国内直连最稳",
       "sites": 113,
-      "home_first": 38,
-      "bytes": 41833,
+      "home_first": 37,
+      "bytes": 41848,
       "cdn": "https://cdn.jsdelivr.net/gh/longge83/tvbox-merged@main/tvbox-network-homefirst.json",
       "mirror": "https://fastly.jsdelivr.net/gh/longge83/tvbox-merged@main/tvbox-network-homefirst.json",
       "pages": "https://longge83.github.io/tvbox-merged/tvbox-network-homefirst.json"
@@ -77,9 +77,9 @@
       "file": "tvbox-home.json",
       "label": "首页版",
       "note": "只保留能出主界面推荐的节点",
-      "sites": 475,
+      "sites": 474,
       "home_first": null,
-      "bytes": 169699,
+      "bytes": 169577,
       "cdn": "https://cdn.jsdelivr.net/gh/longge83/tvbox-merged@main/tvbox-home.json",
       "mirror": "https://fastly.jsdelivr.net/gh/longge83/tvbox-merged@main/tvbox-home.json",
       "pages": "https://longge83.github.io/tvbox-merged/tvbox-home.json"
@@ -112,7 +112,7 @@
       "note": "仅国内直连友好站点",
       "sites": 113,
       "home_first": null,
-      "bytes": 41472,
+      "bytes": 41487,
       "cdn": "https://cdn.jsdelivr.net/gh/longge83/tvbox-merged@main/tvbox-network.json",
       "mirror": "https://fastly.jsdelivr.net/gh/longge83/tvbox-merged@main/tvbox-network.json",
       "pages": "https://longge83.github.io/tvbox-merged/tvbox-network.json"
@@ -278,18 +278,18 @@
   "home_grades": {
     "likely": 437,
     "unknown": 614,
-    "fail": 393,
-    "ok": 38
+    "fail": 394,
+    "ok": 37
   },
   "home_inferred": 232,
   "play": {
     "sampled": 41,
-    "list_rate": 0.9512,
-    "detail_rate": 0.9512,
+    "list_rate": 0.9268,
+    "detail_rate": 0.9268,
     "play_rate": 0.122,
     "search_rate": 0.7805,
     "playable": 5,
-    "parses_alive_rate": 0.3,
+    "parses_alive_rate": 0.5,
     "parses_total": 106
   },
   "false_kill_rate": 0.3,
@@ -319,7 +319,7 @@
       "jar_health": "success",
       "regression": "failure"
     },
-    "run_id": "51213400871"
+    "run_id": "51216510766"
   },
   "stable": {
     "tag": "stable-20261110",
@@ -502,8 +502,8 @@
       "sites": 1531,
       "lite": 560,
       "network": 123,
-      "home_sites": 475,
-      "home_ok": 38,
+      "home_sites": 474,
+      "home_ok": 37,
       "play_rate": 0.122,
       "false_kill_rate": 0.3,
       "sources_ok": 17,
@@ -585,12 +585,12 @@
   },
   "live": {
     "ran": true,
-    "shandong_playable": 21,
-    "shandong_main": 13,
+    "shandong_playable": 20,
+    "shandong_main": 12,
     "list_lines": 14,
     "list_exists": true,
     "iptv_exists": true,
-    "iptv_lines": 134,
+    "iptv_lines": 122,
     "sources_total": 49,
     "sources_ok": 30,
     "shells": [],
@@ -611,11 +611,6 @@
         "ok": 2
       },
       {
-        "name": "cluntop",
-        "url": "https://clun.top/lib/iptv.m3u",
-        "ok": 1
-      },
-      {
         "name": "虎牙一起看",
         "url": "https://sub.ottiptv.cc/huyayqk.m3u",
         "ok": 1
@@ -634,6 +629,11 @@
         "name": "suxuang",
         "url": "https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
         "ok": 1
+      },
+      {
+        "name": "Guovin",
+        "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+        "ok": 1
       }
     ],
     "blocklist": 1
@@ -648,6 +648,6 @@
     "jar_fail_streak": 15,
     "jar_fail_ge2": 13,
     "ext_fail_streak": 272,
-    "ext_fail_ge2": 260
+    "ext_fail_ge2": 259
   }
 }

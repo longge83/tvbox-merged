@@ -1,62 +1,62 @@
 {
   "date": "2026-12-23",
-  "commit": "4b1a919b078a30c5eace18033da2f39dba0f12e1",
+  "commit": "c64b3c5c7f9e79a0bad64c2c947c4efd10c6f9d0",
   "env": {
     "env": "github-actions",
-    "runner": "51213400871",
+    "runner": "51216510766",
     "proxy": false,
-    "generated": "2026-12-23 01:01:28 UTC"
+    "generated": "2026-12-23 01:19:28 UTC"
   },
   "files": {
     "tvbox-full-homefirst.json": {
-      "sha256": "03a7b6756b0e8aed",
+      "sha256": "da1399cd9c63f4c5",
       "bytes": 419983,
       "sites": 1482
     },
     "tvbox-lite-homefirst.json": {
-      "sha256": "e46c2c1b54e432fb",
+      "sha256": "c6ecb4db67d6da8c",
       "bytes": 149251,
       "sites": 515
     },
     "tvbox-network-homefirst.json": {
-      "sha256": "bf1f06a62f5123c4",
-      "bytes": 41833,
+      "sha256": "cc393bdcdf259122",
+      "bytes": 41848,
       "sites": 113
     },
     "tvbox-home.json": {
-      "sha256": "abcd6ef97a2f7eaf",
-      "bytes": 169699,
-      "sites": 475
+      "sha256": "b10375aeca9843f9",
+      "bytes": 169577,
+      "sites": 474
     },
     "tvbox.json": {
-      "sha256": "6e1ec79766579e15",
+      "sha256": "edff5906835d65dd",
       "bytes": 419576,
       "sites": 1482
     },
     "tvbox-lite.json": {
-      "sha256": "79c69cb9e66fc92e",
+      "sha256": "9adc81fd38ff0de0",
       "bytes": 148875,
       "sites": 515
     },
     "tvbox-network.json": {
-      "sha256": "50b7ef8559d8c6af",
-      "bytes": 41472,
+      "sha256": "6371b46932ccb622",
+      "bytes": 41487,
       "sites": 113
     },
     "tvbox-quality.json": {
-      "sha256": "a939408e141730c2",
-      "bytes": 115505,
-      "sites": 259
+      "sha256": "d2bad1eb6abc7d75",
+      "bytes": 117042,
+      "sites": 258
     },
     "tvbox-cn-fast.json": {
-      "sha256": "b135d3109a0f603b",
-      "bytes": 28676,
+      "sha256": "181b15115e9f3c0f",
+      "bytes": 29457,
       "sites": 51
     },
     "tvbox-stable7.json": {
-      "sha256": "e3e6c5bdae7514e2",
-      "bytes": 123407,
-      "sites": 357
+      "sha256": "07cc9c115f1d04ef",
+      "bytes": 121910,
+      "sites": 350
     }
   },
   "assert_passed": true,

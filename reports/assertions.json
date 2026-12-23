@@ -3,9 +3,9 @@
   "passed": true,
   "env": {
     "env": "github-actions",
-    "runner": "51216510766",
+    "runner": "51217752924",
     "proxy": false,
-    "generated": "2026-12-23 01:18:59 UTC"
+    "generated": "2026-12-23 01:25:57 UTC"
   },
   "checks": {
     "json_valid_no_dup_key": true,
@@ -54,7 +54,7 @@
     },
     "csp_has_jar": {
       "ok": true,
-      "detail": "284/966 个 csp 缺 jar (29.4%, 阈值 30%): 37:⚡┃闪电┃优汐,75:更新日期:【侏罗纪】,84:秒看,109:🅱哔哔合集┃弹幕"
+      "detail": "284/966 个 csp 缺 jar (29.4%, 阈值 30%): 36:QQ频道：肥猫宝贝,37:⚡┃闪电┃优汐,47:手机┃推送,86:秒看"
     },
     "no_relative_path": {
       "ok": true,
@@ -70,7 +70,7 @@
     },
     "home_subset_of_full": {
       "ok": true,
-      "detail": "首页版 474 ⊆ 全量 1482"
+      "detail": "首页版 475 ⊆ 全量 1482"
     },
     "homefirst_same_site_count": {
       "ok": true,
@@ -150,39 +150,34 @@
     },
     "live_sources_sane": {
       "ok": true,
-      "detail": "山东联通专列表 122 条线路、山东台专列表 2 个频道、收费黑名单 1 条、配置无引用断裂"
+      "detail": "山东联通专列表 108 条线路、山东台专列表 14 个频道、收费黑名单 1 条、配置无引用断裂"
     },
     "jar_sample_reachable": {
       "ok": true,
-      "detail": "9/20 可用 (45%, 阈值 20%，昨日 40%)"
+      "detail": "8/20 可用 (40%, 阈值 20%，昨日 45%)"
     },
     "ext_sample_reachable": {
       "ok": true,
-      "detail": "14/20 可用 (70%, 阈值 20%，昨日 55%)"
+      "detail": "12/20 可用 (60%, 阈值 20%，昨日 70%)"
     }
   },
   "failed": [],
   "sample": {
     "jar": [
       {
-        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/jar/pg.jar",
-        "status": 200,
-        "ok": true
-      },
-      {
         "url": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar",
         "status": 200,
         "ok": true
       },
       {
-        "url": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/jar/pg.jar",
         "status": 200,
         "ok": true
       },
       {
-        "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/fty.jar",
-        "status": 404,
-        "ok": false
+        "url": "https://clun.top/pg.jar",
+        "status": 200,
+        "ok": true
       },
       {
         "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/libs/jar/XBPQ.jar",
@@ -195,7 +190,17 @@
         "ok": false
       },
       {
-        "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/libs/jar/XYQH.jar",
+        "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/libs/jar/xyq.jar",
+        "status": 404,
+        "ok": false
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/libs/jar/Token.jar",
+        "status": 404,
+        "ok": false
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/libs/jar/P4.jar",
         "status": 404,
         "ok": false
       },
@@ -205,12 +210,7 @@
         "ok": false
       },
       {
-        "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/libs/jar/xyq.jar",
-        "status": 404,
-        "ok": false
-      },
-      {
-        "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/libs/jar/app.jar",
+        "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/libs/jar/XYQH.jar",
         "status": 404,
         "ok": false
       },
@@ -220,14 +220,19 @@
         "ok": false
       },
       {
-        "url": "https://raw.githubusercontent.com/apaodh/apaodh/main/backups/jar/vox.jar",
+        "url": "http://xhztv.top/xhz/Yoursmile.jar",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/libs/jar/app.jar",
         "status": 404,
         "ok": false
       },
       {
-        "url": "https://clun.top/pg.jar",
-        "status": 200,
-        "ok": true
+        "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/libs/jar/c.jar",
+        "status": 404,
+        "ok": false
       },
       {
         "url": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/jar/custom_spider.jar",
@@ -235,14 +240,9 @@
         "ok": true
       },
       {
-        "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/libs/jar/P4.jar",
+        "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/fty.jar",
         "status": 404,
         "ok": false
-      },
-      {
-        "url": "http://xhztv.top/xhz/Yoursmile.jar",
-        "status": 200,
-        "ok": true
       },
       {
         "url": "http://home.jundie.top:81/jar/top98_1.jar",
@@ -267,110 +267,110 @@
     ],
     "ext": [
       {
-        "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/libs/hccx/米爱影视.json",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/json/market.json",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/libs/c/03yy.json",
         "status": 404,
         "ok": false
       },
       {
-        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/斗鱼直播.js",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/兰花影院.js",
         "status": 200,
         "ok": true
       },
       {
-        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/AGE动漫.js",
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/宝片[V2].js",
         "status": 200,
         "ok": true
       },
       {
-        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/短视频.js",
+        "url": "https://clun.top/js/s/茶杯狐.json",
         "status": 200,
         "ok": true
       },
       {
-        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/大师兄影视.js",
-        "status": 200,
-        "ok": true
-      },
-      {
-        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/4khdr.js",
-        "status": 200,
-        "ok": true
-      },
-      {
-        "url": "https://raw.githubusercontent.com/apaodh/apaodh/main/backups/js/酷我听书.js",
+        "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/libs/xyq/素白白.json",
         "status": 404,
         "ok": false
       },
       {
-        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/曲奇动漫.js",
-        "status": 200,
-        "ok": true
-      },
-      {
-        "url": "https://raw.githubusercontent.com/apaodh/apaodh/main/backups/js/第一故事.js",
+        "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/libs/hccx/酷奇MV.json",
         "status": 404,
         "ok": false
       },
       {
-        "url": "http://aiduanju.vip/",
-        "status": 0,
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/曲奇影视[V2].js",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://raw.githubusercontent.com/qist/tvbox/master/lib/token.json$$$null$$$null$$$1",
+        "status": 404,
         "ok": false
       },
       {
-        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/磁力熊[磁].js",
-        "status": 200,
-        "ok": true
-      },
-      {
-        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/大米星球[V2].js",
-        "status": 200,
-        "ok": true
-      },
-      {
-        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/4K电影网.js",
-        "status": 200,
-        "ok": true
-      },
-      {
-        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/看了么.js",
-        "status": 200,
-        "ok": true
-      },
-      {
-        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/路人甲[V2].js",
-        "status": 200,
-        "ok": true
-      },
-      {
-        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/看韩剧.js",
-        "status": 200,
-        "ok": true
-      },
-      {
-        "url": "https://www.4kcz.com",
-        "status": 403,
+        "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/libs/js/360.js",
+        "status": 404,
         "ok": false
       },
       {
-        "url": "http://103.205.254.65:25252/仅供测试/lib/养生.js",
-        "status": 200,
-        "ok": true
-      },
-      {
-        "url": "https://myd666.tv/lvdou_api.php/v1.vod",
-        "status": 200,
-        "ok": true
-      },
-      {
-        "url": "http://122.228.84.103:5822/api.php/app/",
-        "status": 0,
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/token.json$$$https:/tv.yydsys.top/$$$null$$$1$$$./wogg.json",
+        "status": 404,
         "ok": false
+      },
+      {
+        "url": "https://raw.githubusercontent.com/qist/tvbox/master/lib/token.json$$$./json/quarkshare.txt",
+        "status": 404,
+        "ok": false
+      },
+      {
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/胖虎.js",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/中国人.js",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "http://api2.rinhome.com",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://xunlei8.me",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://szyyds.cn/js/7294.js",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://sub.ottiptv.cc/yylunbo.m3u",
+        "status": 200,
+        "ok": true
+      },
+      {
+        "url": "https://app.365ting.com",
+        "status": 500,
+        "ok": false
+      },
+      {
+        "url": "https://api.ztcgi.com",
+        "status": 200,
+        "ok": true
       }
     ]
   },
   "sample_rates": {
-    "jar": 0.45,
-    "ext": 0.7
+    "jar": 0.4,
+    "ext": 0.6
   },
   "sites": 1482
 }

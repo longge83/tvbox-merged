@@ -2,9 +2,9 @@
   "date": "2026-12-23",
   "env": {
     "env": "github-actions",
-    "runner": "51220295001",
+    "runner": "51467801393",
     "proxy": false,
-    "generated": "2026-12-23 01:42:16 UTC"
+    "generated": "2026-12-23 23:57:40 UTC"
   },
   "passed": false,
   "total": 47,
@@ -76,7 +76,7 @@
       "origin": "第一轮：csp 爬虫节点没有 jar",
       "title": "csp 站点缺 jar 比例不超过 30%",
       "ok": true,
-      "detail": "284/966 个 csp 站点缺 jar（上游本身可能没写，阈值 30%）",
+      "detail": "285/970 个 csp 站点缺 jar（上游本身可能没写，阈值 30%）",
       "critical": true
     },
     {

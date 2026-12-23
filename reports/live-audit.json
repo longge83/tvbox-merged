@@ -2,26 +2,26 @@
   "date": "2026-12-23",
   "env": {
     "env": "github-actions",
-    "runner": "51220295001",
+    "runner": "51467801393",
     "proxy": false,
-    "generated": "2026-12-23 01:41:44 UTC"
+    "generated": "2026-12-23 23:57:06 UTC"
   },
   "sources": [
     {
       "name": "live · epg.pw",
       "url": "https://epg.pw/test_channels.m3u",
       "status": 200,
-      "chans": 1150,
-      "sec": 0.2,
+      "chans": 328,
+      "sec": 0.1,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 1,
-      "reuse_url": "https://stream1.freetv.fun/14c87f10a46e1e1534f29f61dcec447841a039fec722fa2c3ae5fc5790077e94.m3u8",
+      "reuse_url": "https://stream1.freetv.fun/4a250dafef7349ead704088bec3993f3cd3b2cdcb604f23bbf700da31434fa08.m3u8",
       "playable": null,
       "err": "",
       "current": true,
       "shell": 0,
-      "shandong_total": 4,
+      "shandong_total": 2,
       "shandong_ok": 0,
       "verdict": "正常"
     },
@@ -29,8 +29,8 @@
       "name": "zbds",
       "url": "https://live.zbds.top/tv/iptv4.m3u",
       "status": 200,
-      "chans": 325,
-      "sec": 1.1,
+      "chans": 302,
+      "sec": 0.4,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 2,
@@ -47,26 +47,26 @@
       "name": "cluntop",
       "url": "https://clun.top/lib/iptv.m3u",
       "status": 200,
-      "chans": 5288,
+      "chans": 5391,
       "sec": 0.2,
       "ad": 1,
       "ad_ratio": 0.0,
-      "reuse": 2,
-      "reuse_url": "https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV02.m3u8$LR•IPV4",
+      "reuse": 3,
+      "reuse_url": "http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8$LR•IPV4•2『线路2』",
       "playable": null,
       "err": "",
       "current": true,
       "shell": 0,
-      "shandong_total": 5,
-      "shandong_ok": 0,
-      "verdict": "正常"
+      "shandong_total": 9,
+      "shandong_ok": 1,
+      "verdict": "山东可播"
     },
     {
       "name": "cluntop_test",
       "url": "https://clun.top/lib/iptv_test.m3u",
       "status": 200,
-      "chans": 2124,
-      "sec": 0.3,
+      "chans": 2166,
+      "sec": 0.2,
       "ad": 1,
       "ad_ratio": 0.0,
       "reuse": 2,
@@ -84,7 +84,7 @@
       "url": "https://mgtv.ottiptv.cc/mglist.m3u",
       "status": 200,
       "chans": 197,
-      "sec": 0.9,
+      "sec": 1.8,
       "ad": 4,
       "ad_ratio": 0.02,
       "reuse": 3,
@@ -101,26 +101,26 @@
       "name": "虎牙一起看",
       "url": "https://sub.ottiptv.cc/huyayqk.m3u",
       "status": 200,
-      "chans": 969,
-      "sec": 0.4,
+      "chans": 988,
+      "sec": 0.5,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 2,
-      "reuse_url": "https://lunbo.ottiptv.cc/huya/28556708",
+      "reuse_url": "https://lunbo.ottiptv.cc/huya/20985844",
       "playable": null,
       "err": "",
       "current": true,
       "shell": 0,
       "shandong_total": 1,
-      "shandong_ok": 1,
-      "verdict": "山东可播"
+      "shandong_ok": 0,
+      "verdict": "正常"
     },
     {
       "name": "斗鱼一起看",
       "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
       "status": 200,
-      "chans": 915,
-      "sec": 0.3,
+      "chans": 912,
+      "sec": 0.6,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 1,
@@ -137,10 +137,10 @@
       "name": "B站直播",
       "url": "https://sub.ottiptv.cc/bililive.m3u",
       "status": 200,
-      "chans": 130,
-      "sec": 0.5,
-      "ad": 0,
-      "ad_ratio": 0.0,
+      "chans": 151,
+      "sec": 0.2,
+      "ad": 1,
+      "ad_ratio": 0.007,
       "reuse": 1,
       "reuse_url": "https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/time/time.mp4",
       "playable": null,
@@ -155,8 +155,8 @@
       "name": "YY轮播",
       "url": "https://sub.ottiptv.cc/yylunbo.m3u",
       "status": 200,
-      "chans": 534,
-      "sec": 0.6,
+      "chans": 523,
+      "sec": 0.4,
       "ad": 2,
       "ad_ratio": 0.004,
       "reuse": 1,
@@ -174,7 +174,7 @@
       "url": "https://la1.wqwqwq.sbs/tv.m3u",
       "status": 530,
       "chans": 0,
-      "sec": 0.1,
+      "sec": 0.3,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 0,
@@ -225,7 +225,7 @@
       "url": "https://m3u.002397.xyz/o_all.m3u",
       "status": 530,
       "chans": 0,
-      "sec": 0.2,
+      "sec": 0.1,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 0,
@@ -259,7 +259,7 @@
       "url": "https://szyyds.cn/tv/live/x.txt",
       "status": 200,
       "chans": 6641,
-      "sec": 4.0,
+      "sec": 9.1,
       "ad": 1,
       "ad_ratio": 0.0,
       "reuse": 7,
@@ -277,7 +277,7 @@
       "url": "http://m.szyyds.cn/api.php?token=8664f352657e8b13585bcf0f84fc3512",
       "status": 200,
       "chans": 20,
-      "sec": 3.4,
+      "sec": 1.1,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 1,
@@ -294,8 +294,8 @@
       "name": "自动更新",
       "url": "https://z.szyyds.cn/iptv",
       "status": 200,
-      "chans": 201,
-      "sec": 0.9,
+      "chans": 244,
+      "sec": 1.6,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 1,
@@ -304,8 +304,8 @@
       "err": "",
       "current": true,
       "shell": 0,
-      "shandong_total": 4,
-      "shandong_ok": 1,
+      "shandong_total": 5,
+      "shandong_ok": 2,
       "verdict": "山东可播"
     },
     {
@@ -313,7 +313,7 @@
       "url": "https://szyyds.cn/tv/live/yy.txt",
       "status": 200,
       "chans": 42285,
-      "sec": 32.5,
+      "sec": 26.6,
       "ad": 17,
       "ad_ratio": 0.0,
       "reuse": 7,
@@ -416,7 +416,7 @@
       "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
       "status": 403,
       "chans": 0,
-      "sec": 0.1,
+      "sec": 0.3,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 0,
@@ -433,7 +433,7 @@
       "url": "http://193.123.86.190:14888/TV/iptv.php",
       "status": 200,
       "chans": 188,
-      "sec": 0.8,
+      "sec": 0.7,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 2,
@@ -450,12 +450,12 @@
       "name": "📡咪咕直播",
       "url": "http://139.224.44.53:1234",
       "status": 200,
-      "chans": 343,
-      "sec": 0.9,
+      "chans": 350,
+      "sec": 1.1,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 2,
-      "reuse_url": "http://139.224.44.53:1234/970656170",
+      "reuse_url": "http://139.224.44.53:1234/970690463",
       "playable": null,
       "err": "",
       "current": true,
@@ -469,7 +469,7 @@
       "url": "http://psp1000.asuscomm.com:1234",
       "status": 0,
       "chans": 0,
-      "sec": 0.3,
+      "sec": 0.4,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 0,
@@ -485,12 +485,12 @@
       "name": "📡咪咕直播3",
       "url": "http://117.72.81.53:3000",
       "status": 200,
-      "chans": 344,
-      "sec": 1.0,
+      "chans": 350,
+      "sec": 2.1,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 2,
-      "reuse_url": "http://117.72.81.53:3000/970656170",
+      "reuse_url": "http://117.72.81.53:3000/970690463",
       "playable": null,
       "err": "",
       "current": true,
@@ -504,7 +504,7 @@
       "url": "http://xhztv.top/xhz/live.txt",
       "status": 200,
       "chans": 2422,
-      "sec": 0.1,
+      "sec": 0.4,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 3,
@@ -522,7 +522,7 @@
       "url": "https://mpimg.cn/down.php/caac7a6dae8f835257a11e7a11291bf2.txt",
       "status": 200,
       "chans": 0,
-      "sec": 0.3,
+      "sec": 0.4,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 0,
@@ -540,7 +540,7 @@
       "url": "http://home.jundie.top:81/Cat/tv/live.txt",
       "status": 404,
       "chans": 0,
-      "sec": 0.4,
+      "sec": 0.8,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 0,
@@ -557,7 +557,7 @@
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/tvlive.txt",
       "status": 200,
       "chans": 1420,
-      "sec": 0.1,
+      "sec": 0.2,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 2,
@@ -575,7 +575,7 @@
       "url": "https://github.moeyy.xyz/https://raw.githubusercontent.com/dxawi/0/main/tvlive.txt",
       "status": 0,
       "chans": 0,
-      "sec": 0.4,
+      "sec": 0.3,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 0,
@@ -592,7 +592,7 @@
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/tvboxtv.txt",
       "status": 200,
       "chans": 1391,
-      "sec": 0.1,
+      "sec": 0.2,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 1,
@@ -609,8 +609,8 @@
       "name": "cntv",
       "url": "https://peterhchina.github.io/iptv/CNTV-V4.m3u",
       "status": 200,
-      "chans": 240,
-      "sec": 0.1,
+      "chans": 268,
+      "sec": 0.2,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 2,
@@ -627,8 +627,8 @@
       "name": "中文",
       "url": "https://iptv-org.github.io/iptv/languages/zho.m3u",
       "status": 200,
-      "chans": 239,
-      "sec": 0.0,
+      "chans": 238,
+      "sec": 0.1,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 1,
@@ -663,7 +663,7 @@
       "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/list.txt",
       "status": 200,
       "chans": 202,
-      "sec": 0.1,
+      "sec": 0.0,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 1,
@@ -699,7 +699,7 @@
       "url": "https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
       "status": 200,
       "chans": 1226,
-      "sec": 0.0,
+      "sec": 0.1,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 3,
@@ -709,8 +709,8 @@
       "current": true,
       "shell": 0,
       "shandong_total": 8,
-      "shandong_ok": 1,
-      "verdict": "山东可播"
+      "shandong_ok": 0,
+      "verdict": "正常"
     },
     {
       "name": "Guovin",
@@ -735,7 +735,7 @@
       "url": "https://raw.githubusercontent.com/mlzlzj/TV/main/output/result.m3u",
       "status": 200,
       "chans": 2024,
-      "sec": 0.1,
+      "sec": 0.2,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 4,
@@ -745,15 +745,15 @@
       "current": true,
       "shell": 0,
       "shandong_total": 45,
-      "shandong_ok": 4,
+      "shandong_ok": 5,
       "verdict": "山东可播"
     },
     {
       "name": "gambiarras",
       "url": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
       "status": 200,
-      "chans": 319,
-      "sec": 0.2,
+      "chans": 316,
+      "sec": 0.1,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 3,
@@ -823,7 +823,7 @@
       "url": "https://raw.githubusercontent.com/jn950/live/main/tv/holive.m3u",
       "status": 200,
       "chans": 361,
-      "sec": 0.1,
+      "sec": 0.2,
       "ad": 0,
       "ad_ratio": 0.0,
       "reuse": 2,
@@ -851,7 +851,7 @@
       "current": true,
       "shell": 0,
       "shandong_total": 218,
-      "shandong_ok": 12,
+      "shandong_ok": 11,
       "verdict": "山东可播"
     },
     {
@@ -1362,6 +1362,24 @@
       "ok": false,
       "kind": "v6",
       "detail": "IPv6 地址",
+      "rk": [
+        9,
+        2,
+        -2
+      ]
+    },
+    {
+      "ch": "山东卫视",
+      "url": "http://112.123.243.37:50085/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0",
+      "group": "IPTV",
+      "hits": 2,
+      "srcs": [
+        "自动更新",
+        "kimwang/白名单"
+      ],
+      "ok": false,
+      "kind": "dead",
+      "detail": "HTTP0",
       "rk": [
         9,
         2,
@@ -2136,40 +2154,6 @@
     },
     {
       "ch": "[BD]山东卫视",
-      "url": "https://stream1.freetv.fun/2e40d5cd041ba4ab13d5c7169b8550129a1ccfbcb6f5769a7c80bf7e18528811.m3u8",
-      "group": "綜合",
-      "hits": 1,
-      "srcs": [
-        "live · epg.pw"
-      ],
-      "ok": false,
-      "kind": "dead",
-      "detail": "HTTP0",
-      "rk": [
-        9,
-        2,
-        -1
-      ]
-    },
-    {
-      "ch": "[BD]山东卫视",
-      "url": "https://stream1.freetv.fun/47d0205692f534ee8dd7425ea6cc3fcf3869730fb51ebd31eeb905605c0328eb.m3u8",
-      "group": "綜合",
-      "hits": 1,
-      "srcs": [
-        "live · epg.pw"
-      ],
-      "ok": false,
-      "kind": "dead",
-      "detail": "HTTP0",
-      "rk": [
-        9,
-        2,
-        -1
-      ]
-    },
-    {
-      "ch": "[BD]山东卫视",
       "url": "https://stream1.freetv.fun/bcee79dc516f812b4a6f6f0777dc2054033a9e3103176c3aad56fb8b07334e2d.m3u8",
       "group": "綜合",
       "hits": 1,
@@ -2306,7 +2290,58 @@
     },
     {
       "ch": "山东卫视",
-      "url": "http://112.123.243.37:50085/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0$LR•IPV4•5『线路1』",
+      "url": "http://222.90.21.30:9901/hls/26/index.m3u8$LR•IPV4•9『线路1』",
+      "group": "卫视",
+      "hits": 1,
+      "srcs": [
+        "cluntop"
+      ],
+      "ok": false,
+      "kind": "dead",
+      "detail": "HTTP404",
+      "rk": [
+        9,
+        2,
+        -1
+      ]
+    },
+    {
+      "ch": "山东卫视",
+      "url": "http://45.192.97.170:8880/play/265897.m3u8$LR•IPV4•9『线路2』",
+      "group": "卫视",
+      "hits": 1,
+      "srcs": [
+        "cluntop"
+      ],
+      "ok": false,
+      "kind": "dead",
+      "detail": "HTTP404",
+      "rk": [
+        9,
+        2,
+        -1
+      ]
+    },
+    {
+      "ch": "山东卫视",
+      "url": "http://27.129.145.110:4433/hls/31/index.m3u8$LR•IPV4•9『线路3』",
+      "group": "卫视",
+      "hits": 1,
+      "srcs": [
+        "cluntop"
+      ],
+      "ok": false,
+      "kind": "json",
+      "detail": "返回 JSON",
+      "rk": [
+        9,
+        2,
+        -1
+      ]
+    },
+    {
+      "ch": "山东卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sdwshd$LR•IPV4•9『线路4』",
       "group": "卫视",
       "hits": 1,
       "srcs": [
@@ -2323,7 +2358,7 @@
     },
     {
       "ch": "山东卫视",
-      "url": "http://124.90.45.52:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•5『线路2』",
+      "url": "http://36.136.38.87:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•9『线路5』",
       "group": "卫视",
       "hits": 1,
       "srcs": [
@@ -2340,7 +2375,7 @@
     },
     {
       "ch": "山东卫视",
-      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8$LR•IPV4•5『线路3』",
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8$LR•IPV4•9『线路6』",
       "group": "卫视",
       "hits": 1,
       "srcs": [
@@ -2357,24 +2392,41 @@
     },
     {
       "ch": "山东卫视",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8$LR•IPV4•5『线路4』",
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8$LR•IPV4•9『线路7』",
       "group": "卫视",
       "hits": 1,
       "srcs": [
         "cluntop"
       ],
       "ok": false,
-      "kind": "dead",
-      "detail": "分片 HTTP0",
+      "kind": "nonhls",
+      "detail": "非 HLS",
       "rk": [
         9,
+        0,
+        -1
+      ]
+    },
+    {
+      "ch": "山东卫视",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8$LR•IPV4•9『线路8』",
+      "group": "卫视",
+      "hits": 1,
+      "srcs": [
+        "cluntop"
+      ],
+      "ok": true,
+      "kind": "hls",
+      "detail": "分片真码流",
+      "rk": [
+        0,
         1,
         -1
       ]
     },
     {
       "ch": "山东卫视",
-      "url": "http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226957/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EjW26v5VaHGy1jQuIA-4EbA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$LR•IPV6•5『线路5』",
+      "url": "http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226957/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EjW26v5VaHGy1jQuIA-4EbA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$LR•IPV6•9『线路9』",
       "group": "卫视",
       "hits": 1,
       "srcs": [
@@ -2663,24 +2715,24 @@
     },
     {
       "ch": "山东卫视",
-      "url": "http://49.221.17.156/hls/40/index.m3u8",
+      "url": "http://101.27.16.103:4080/hls/52/index.m3u8",
       "group": "IPTV",
       "hits": 1,
       "srcs": [
         "自动更新"
       ],
-      "ok": false,
-      "kind": "dead",
-      "detail": "HTTP0",
+      "ok": true,
+      "kind": "hls",
+      "detail": "分片真码流",
       "rk": [
-        9,
+        0,
         2,
         -1
       ]
     },
     {
       "ch": "山东卫视",
-      "url": "http://221.226.51.220:50081/newlive/live/hls/35/live.m3u8",
+      "url": "http://120.40.39.246:352/newlive/live/hls/35/live.m3u8",
       "group": "IPTV",
       "hits": 1,
       "srcs": [
@@ -2839,11 +2891,11 @@
       "srcs": [
         "suxuang"
       ],
-      "ok": true,
-      "kind": "hls",
-      "detail": "分片真码流",
+      "ok": false,
+      "kind": "dead",
+      "detail": "HTTP403",
       "rk": [
-        0,
+        9,
         5,
         -1
       ]
@@ -3043,11 +3095,11 @@
       "srcs": [
         "mlzlzj"
       ],
-      "ok": false,
-      "kind": "dead",
-      "detail": "分片 HTTP0",
+      "ok": true,
+      "kind": "hls",
+      "detail": "分片真码流",
       "rk": [
-        9,
+        0,
         1,
         -1
       ]
@@ -3480,23 +3532,6 @@
     {
       "ch": "山东卫视",
       "url": "http://183.11.239.36:808/hls/43/index.m3u8",
-      "group": "whitelist",
-      "hits": 1,
-      "srcs": [
-        "kimwang/白名单"
-      ],
-      "ok": true,
-      "kind": "hls",
-      "detail": "分片真码流",
-      "rk": [
-        0,
-        2,
-        -1
-      ]
-    },
-    {
-      "ch": "山东卫视",
-      "url": "http://112.123.243.37:50085/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0",
       "group": "whitelist",
       "hits": 1,
       "srcs": [
@@ -4404,8 +4439,8 @@
         "kimwang/白名单"
       ],
       "ok": false,
-      "kind": "web",
-      "detail": "返回网页",
+      "kind": "dead",
+      "detail": "HTTP401",
       "rk": [
         9,
         5,
@@ -4523,8 +4558,8 @@
         "kimwang/白名单"
       ],
       "ok": false,
-      "kind": "dead",
-      "detail": "HTTP0",
+      "kind": "web",
+      "detail": "返回网页",
       "rk": [
         9,
         5,
@@ -4540,8 +4575,8 @@
         "kimwang/白名单"
       ],
       "ok": false,
-      "kind": "web",
-      "detail": "返回网页",
+      "kind": "dead",
+      "detail": "HTTP0",
       "rk": [
         9,
         5,
@@ -4574,8 +4609,8 @@
         "kimwang/白名单"
       ],
       "ok": false,
-      "kind": "web",
-      "detail": "返回网页",
+      "kind": "dead",
+      "detail": "HTTP0",
       "rk": [
         9,
         5,
@@ -4591,8 +4626,8 @@
         "kimwang/白名单"
       ],
       "ok": false,
-      "kind": "dead",
-      "detail": "HTTP0",
+      "kind": "web",
+      "detail": "返回网页",
       "rk": [
         9,
         5,
@@ -5033,8 +5068,8 @@
         "kimwang/白名单"
       ],
       "ok": false,
-      "kind": "web",
-      "detail": "返回网页",
+      "kind": "dead",
+      "detail": "HTTP0",
       "rk": [
         9,
         5,
@@ -5067,8 +5102,8 @@
         "kimwang/白名单"
       ],
       "ok": false,
-      "kind": "dead",
-      "detail": "HTTP0",
+      "kind": "web",
+      "detail": "返回网页",
       "rk": [
         9,
         5,
@@ -5662,8 +5697,8 @@
         "jn950/holive"
       ],
       "ok": false,
-      "kind": "master",
-      "detail": "master 无子地址",
+      "kind": "dead",
+      "detail": "HTTP0",
       "rk": [
         9,
         5,
@@ -6087,8 +6122,8 @@
         "kimwang/白名单"
       ],
       "ok": false,
-      "kind": "dead",
-      "detail": "HTTP0",
+      "kind": "web",
+      "detail": "返回网页",
       "rk": [
         9,
         5,
@@ -6817,18 +6852,18 @@
       "srcs": [
         "虎牙一起看"
       ],
-      "ok": true,
-      "kind": "hls",
-      "detail": "分片真码流",
+      "ok": false,
+      "kind": "nonhls",
+      "detail": "非 HLS",
       "rk": [
-        0,
+        9,
         5,
         -1
       ]
     }
   ],
   "shandong_playable": 19,
-  "shandong_main_playable": 11,
-  "shandong_list_lines": 14,
-  "elapsed": 117.6
+  "shandong_main_playable": 12,
+  "shandong_list_lines": 13,
+  "elapsed": 111.6
 }

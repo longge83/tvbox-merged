@@ -49,13 +49,12 @@ jobs:
                 tvbox-full-homefirst.json tvbox-lite-homefirst.json \
                 tvbox-network-homefirst.json \
                 tvbox-quality.json tvbox-cn-fast.json tvbox-stable7.json \
-                home-sites.txt live-henan.m3u \
+                home-sites.txt live-henan.m3u iptv.txt live-shandong.m3u \
                 reports/assertions.json reports/regression.json \
                 reports/build-status.json reports/live-audit.json \
                 reports/audit-latest.md \
                 reports/regression-latest.md
-          echo "已清除 7 份派生配置 + home-sites.txt + 6 份每日结论，等待本轮重新生成"
-          echo "iptv.txt / live-shandong.m3u 不预清除：探测失败时保留上一版，绝不用空列表覆盖"
+          echo "已清除 7 份派生配置 + home-sites.txt + 自建专列表 + 6 份每日结论，等待本轮重新生成"
 
       - name: 聚合 + 存活复检（含多日判定、外置过滤、parses 去重）
         run: python scripts/build.py
@@ -114,22 +113,12 @@ jobs:
 
       # 直播源审计：lives 里存的是「列表地址」，聚合阶段看不到里面有没有山东台、
       # 能不能播。这一步把每个列表拆成频道，按「列表→分片」两层实测，剔除
-      # 「一半以上频道是促销/导流」的收费壳，并把实测能出码流的山东台线路
-      # 汇成 live-shandong.m3u 插到 lives（iptv.txt 之后）。
-      # 必须跑在所有配置生成之后：它要改 lives 顺序，前面任何一步重排都会覆盖。
-      - name: 直播源审计（山东台实测 / 收费源剔除 / 专列表）
+      # 「一半以上频道是促销/导流」的收费壳；lives 只保留上游聚合来的 tvbox 线路，
+      # 不再生成或插入任何自建专列表。
+      - name: 直播源审计（山东台实测 / 收费源剔除）
         id: live_audit
         continue-on-error: true
         run: python scripts/live_audit.py --apply --workers 12
-
-      # 山东联通专列表 iptv.txt：从 nas-iptv-deliverable 的 ffmpeg 实测线路库
-      # 提取央视/卫视/山东/稳定影视剧场，剔除组播内网与收费壳，按成功率+延迟+广电 CDN
-      # 择优，置顶插入全部配置的 lives 第一位并清掉原河南专列表。
-      # 必须跑在 live_audit 之后：后者会把 live-shandong.m3u 排到第二位。
-      - name: 生成山东联通专列表 iptv.txt 并置顶
-        id: build_iptv
-        continue-on-error: true
-        run: python scripts/build_iptv.py --apply
 
       # ── 2. 保险丝：任一硬检查失败就中止，线上保持上一版 ──────────
       - name: 回归断言（失败则不提交）
@@ -199,7 +188,7 @@ jobs:
                    tvbox-full-homefirst.json tvbox-lite-homefirst.json \
                    tvbox-network-homefirst.json \
                    tvbox-quality.json tvbox-cn-fast.json tvbox-stable7.json \
-                   home-sites.txt quality.json history/ live-shandong.m3u iptv.txt \
+                   home-sites.txt quality.json history/ \
                    reports/audit-latest.md reports/regression-latest.md \
                    reports/assertions.json reports/regression.json \
                    reports/build-status.json reports/live-audit.json; do

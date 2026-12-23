@@ -15,12 +15,12 @@
   4. 收费壳  一半以上频道是促销/导流，或某个提示视频被大量频道复用
 
 产出：
-  live-shandong.m3u     自己校验过的山东台专列表（可播的在前，按线路编号）
   reports/live-audit.json  每源频道数 / 可播率 / 广告占比 / 山东可播数
+  （不产出专列表；lives 只保留上游聚合来的 tvbox 线路）
 
 用法：
   python scripts/live_audit.py                  # 只出报告
-  python scripts/live_audit.py --apply          # 同时改配置：剔广告壳、山东优先、插专列表
+  python scripts/live_audit.py --apply          # 同时改配置：剔广告壳、清自建专列表、保持原序
   python scripts/live_audit.py --extra live_sources.txt   # 把候选新源一起评估
 """
 import argparse
@@ -403,7 +403,7 @@ def write_live_blocklist(urls):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--apply", action="store_true", help="回写配置：剔广告壳 / 山东优先 / 插专列表")
+    ap.add_argument("--apply", action="store_true", help="回写配置：剔广告壳 / 清自建专列表 / 保持原序")
     ap.add_argument("--extra", default="", help="额外候选源清单（名称|URL），一并评估")
     ap.add_argument("--sample", type=int, default=0, help="每源抽样多少条频道测可播率，0=不抽")
     ap.add_argument("--only-extra", action="store_true",
@@ -465,16 +465,9 @@ def main():
     main_ok = [x for x in playable if SHANDONG_MAIN_RX.search(x["ch"])]
     print("山东台可播 %d/%d（其中山东卫视 %d）" % (len(playable), len(todo), len(main_ok)), flush=True)
 
-    m3u, picked = build_shandong_m3u(playable)
-    live_msg = ""
-    if picked:
-        # 只有真出码流才覆盖：探测全挂（比如跑在境外节点）时保留上一版，
-        # 绝不用一份空列表覆盖掉用户还能用的线路。
-        with open(SHANDONG_LIST, "w", encoding="utf-8") as f:
-            f.write(m3u)
-        live_msg = "山东专列表 %d 条线路" % picked
-    else:
-        live_msg = "本轮没有实测可播的山东线路，保留上一版 %s" % SHANDONG_LIST
+    # 不再生成 / 维护自建专列表：lives 只保留上游聚合来的 tvbox 线路。
+    _, picked = build_shandong_m3u(playable)
+    live_msg = "仅审计，不产出专列表（本轮山东可播 %d 条）" % picked
 
     # ---- 每源结论 ----
     sd_ok_by_src = {}
@@ -509,10 +502,11 @@ def main():
     # ---- 回写配置 ----
     dropped, moved = [], 0
     if args.apply:
-        adv = {r["url"]: r["shandong_ok"] for r in rows}
         live_block = load_live_blocklist()
-        iptv_url = PAGES_BASE + "iptv.txt"
-        old_henan_url = PAGES_BASE + "live-henan.m3u"
+        # 只做「剔收费源 + 去重 + 保持原序」：不再插入任何自建专列表，
+        # lives 全部是上游聚合来的 tvbox 直播源列表。
+        self_list_urls = (PAGES_BASE + "iptv.txt", PAGES_BASE + "live-henan.m3u",
+                          PAGES_BASE + "live-shandong.m3u")
         for cfg in CONFIGS:
             if not os.path.exists(cfg):
                 continue
@@ -523,7 +517,9 @@ def main():
             out, seen_u = [], set()
             for g in lives:
                 u = str(g.get("url") or "")
-                if u == old_henan_url:       # 从 fork 原项目迁移：清掉旧河南专列表
+                # 清掉历史遗留的自建专列表条目（含各域名变体）
+                if u in self_list_urls or u.endswith(("/iptv.txt", "/live-henan.m3u",
+                                                       "/live-shandong.m3u")):
                     continue
                 if u in shells or any(b in u for b in live_block):
                     if u not in dropped:
@@ -533,32 +529,8 @@ def main():
                     continue
                 seen_u.add(u)
                 out.append(g)
-            # 四档：山东联通精选 iptv.txt 第一，山东台自建专列表第二，
-            # 其次是能播山东台的源，其余保持原序。
-            # 专列表必须单独占一档：它也是 lives 里的一条，adv 查不到它，
-            # 和「山东可播=0」的源同档就会被 sort 甩到中间去。
-            def is_iptv_entry(g):
-                return str(g.get("url") or "").endswith("/iptv.txt") or iptv_url == str(g.get("url") or "")
-
-            def rank_live(g):
-                u = str(g.get("url") or "")
-                if is_iptv_entry(g):
-                    return 0
-                if u == SHANDONG_LIST_URL or u.endswith("/live-shandong.m3u"):
-                    return 1
-                return 2 if adv.get(u, 0) else 3
-            out.sort(key=rank_live)
-            if picked and not any(str(g.get("url") or "").endswith("/live-shandong.m3u") for g in out):
-                entry = {"name": SHANDONG_ENTRY, "type": "0", "url": SHANDONG_LIST_URL}
-                # 客户端播放时会裸 .trim() 这些 String 字段，缺键就是空指针。
-                # 其它 lives 条目都被 polish 补过，新插的这条必须走同一口径。
-                common.client_compat(entry, "live")
-                pos = next((i + 1 for i, g in enumerate(out) if is_iptv_entry(g)), 0)
-                out.insert(pos, entry)
             moved += sum(1 for a, b in zip(lives, out) if a is not b)
             d["lives"] = out
-            # 删了收费源、加了专列表，_meta 里的计数必须同步：断言
-            # json_valid_no_dup_key / _meta 计数一致 是硬检查，不同步就整轮阻断。
             if isinstance(d.get("_meta"), dict):
                 d["_meta"]["lives"] = len(out)
             common.write_json(cfg, d, skip_unchanged=True)

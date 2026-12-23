@@ -492,13 +492,13 @@ def build_checks(cfgs, bad, online, proxy):
         unversioned = [u for u in re.findall(
             r"https?://(?:cdn|fastly|gcore|testingcf)\.jsdelivr\.net/gh/[^\s`)\]]+",
             readme) if "@" not in u.split("/gh/", 1)[-1].split("/", 1)[0]]
-        ok = ("dimogu.github.io/tvbox-merged/" in readme
-              and "@main/%s" in hp
-              and not unversioned)
+        pages_ok = any(d in readme for d in
+                       ("longge83.github.io/tvbox-merged/",
+                        "dimogu.github.io/tvbox-merged/"))
+        ok = (pages_ok and "@main/%s" in hp and not unversioned)
         return ok, ("README 主推 Pages、无无版本号 CDN 直链；健康页直链均带 @main"
                     if ok else "README/健康页口径不一致：Pages=%s, @main=%s, 无版本CDN=%s"
-                    % ("dimogu.github.io/tvbox-merged/" in readme,
-                       "@main/%s" in hp, unversioned[:2]))
+                    % (pages_ok, "@main/%s" in hp, unversioned[:2]))
 
     check("B12", B, "第九轮：README 要求 Pages 主线路；健康页给无版本 CDN 链接",
           "README 主线路 Pages / health.py 直链带 @main", c_b12)
@@ -977,7 +977,7 @@ def build_checks(cfgs, bad, online, proxy):
           "收费 / 导流直播源判定与按族剔除", c_live_shell)
 
     def c_shandong():
-        """山东台专列表：识台不误收、组播/v6 排除、只收实测可播，三件事都不能错。"""
+        """山东台审计：识台不误收、组播/v6 排除，两件事都不能错。"""
         import live_audit as LA
         bad = []
         hits = ["山东卫视", "山东教育卫视", "齐鲁频道", "济南电视台", "青岛频道", "SDTV"]
@@ -993,26 +993,12 @@ def build_checks(cfgs, bad, online, proxy):
             ok, k, _ = LA.probe(u, timeout=1)
             if ok or k != kind:
                 bad.append("%s 应判 %s，实际 %s/%s" % (u[:26], kind, ok, k))
-        # 专列表只收实测可播，且必须是标准 M3U
-        rows = [{"ch": "山东卫视", "url": "http://a/1.m3u8", "ok": True, "rk": (0, 0, -3)},
-                {"ch": "山东卫视", "url": "http://a/2.m3u8", "ok": False, "rk": (9, 5, 0)},
-                {"ch": "山东教育卫视", "url": "http://a/3.m3u8", "ok": True, "rk": (0, 0, -1)}]
-        txt, n = LA.build_shandong_m3u(rows, per_ch=6, total=40)
-        if not txt.startswith("#EXTM3U") or n != 2:
-            bad.append("专列表应只收 2 条可播线路（实际 %d 条）" % n)
-        if "http://a/2.m3u8" in txt:
-            bad.append("不可播线路混进了专列表")
-        # 真实产物过一遍（审计步骤失败时文件不存在，跳过而不是判失败）
-        if os.path.exists("live-shandong.m3u"):
-            t = open("live-shandong.m3u", encoding="utf-8").read()
-            if not t.startswith("#EXTM3U") or "#EXTINF" not in t:
-                bad.append("live-shandong.m3u 结构不合规")
-        return not bad, ("识台不误收 + 组播/v6 排除 + 只收实测可播"
+        return not bad, ("识台不误收 + 组播/v6 排除"
                          if not bad else "；".join(bad))
 
     check("B30", B, "本轮：直播列表里混着组播内网、IPv6 分片与收费提示视频，"
           "裸省份关键词还会误收风景慢直播",
-          "山东台识台 / 组播v6 排除 / 专列表只收可播", c_shandong)
+          "山东台识台 / 组播v6 排除", c_shandong)
 
 
     # ---------- C. 线上线路（可选，需网络） ----------

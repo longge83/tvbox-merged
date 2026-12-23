@@ -1,67 +1,67 @@
 {
   "date": "2026-12-23",
-  "commit": "c64b3c5c7f9e79a0bad64c2c947c4efd10c6f9d0",
+  "commit": "ac74d3c0ff8d5ca9cbd55dab176c45793803135e",
   "env": {
     "env": "github-actions",
-    "runner": "51216510766",
+    "runner": "51217752924",
     "proxy": false,
-    "generated": "2026-12-23 01:19:28 UTC"
+    "generated": "2026-12-23 01:26:29 UTC"
   },
   "files": {
     "tvbox-full-homefirst.json": {
-      "sha256": "da1399cd9c63f4c5",
-      "bytes": 419983,
+      "sha256": "e6bf47c7c6929b0e",
+      "bytes": 419984,
       "sites": 1482
     },
     "tvbox-lite-homefirst.json": {
-      "sha256": "c6ecb4db67d6da8c",
-      "bytes": 149251,
+      "sha256": "74b829ab4f1b8f84",
+      "bytes": 149252,
       "sites": 515
     },
     "tvbox-network-homefirst.json": {
-      "sha256": "cc393bdcdf259122",
-      "bytes": 41848,
+      "sha256": "0774301249d58f6e",
+      "bytes": 41849,
       "sites": 113
     },
     "tvbox-home.json": {
-      "sha256": "b10375aeca9843f9",
-      "bytes": 169577,
-      "sites": 474
+      "sha256": "daf18402ba506e34",
+      "bytes": 169699,
+      "sites": 475
     },
     "tvbox.json": {
-      "sha256": "edff5906835d65dd",
+      "sha256": "9fbe3128a432fab2",
       "bytes": 419576,
       "sites": 1482
     },
     "tvbox-lite.json": {
-      "sha256": "9adc81fd38ff0de0",
+      "sha256": "3c290a5bc9504206",
       "bytes": 148875,
       "sites": 515
     },
     "tvbox-network.json": {
-      "sha256": "6371b46932ccb622",
+      "sha256": "2863d616238bafe6",
       "bytes": 41487,
       "sites": 113
     },
     "tvbox-quality.json": {
-      "sha256": "d2bad1eb6abc7d75",
-      "bytes": 117042,
-      "sites": 258
+      "sha256": "81e428294d511570",
+      "bytes": 116218,
+      "sites": 260
     },
     "tvbox-cn-fast.json": {
-      "sha256": "181b15115e9f3c0f",
-      "bytes": 29457,
+      "sha256": "eb79200d955b2a5c",
+      "bytes": 28678,
       "sites": 51
     },
     "tvbox-stable7.json": {
-      "sha256": "07cc9c115f1d04ef",
-      "bytes": 121910,
-      "sites": 350
+      "sha256": "e5c65ee7f470b7dc",
+      "bytes": 125442,
+      "sites": 357
     }
   },
   "assert_passed": true,
   "assert_pass_streak": 0,
-  "play_rate": 0.122,
-  "false_kill_rate": 0.3,
+  "play_rate": 0.1463,
+  "false_kill_rate": 0.32,
   "sources_failed": []
 }

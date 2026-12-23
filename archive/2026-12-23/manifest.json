@@ -1,67 +1,67 @@
 {
   "date": "2026-12-23",
-  "commit": "a8053f1babd39c9bc668da04f9a70112a7fc5758",
+  "commit": "4b1a919b078a30c5eace18033da2f39dba0f12e1",
   "env": {
     "env": "github-actions",
-    "runner": "51203685087",
+    "runner": "51213400871",
     "proxy": false,
-    "generated": "2026-12-23 00:06:33 UTC"
+    "generated": "2026-12-23 01:01:28 UTC"
   },
   "files": {
     "tvbox-full-homefirst.json": {
-      "sha256": "701a41f3cc39efd0",
-      "bytes": 419842,
+      "sha256": "03a7b6756b0e8aed",
+      "bytes": 419983,
       "sites": 1482
     },
     "tvbox-lite-homefirst.json": {
-      "sha256": "e4effefe5f18b614",
-      "bytes": 149110,
+      "sha256": "e46c2c1b54e432fb",
+      "bytes": 149251,
       "sites": 515
     },
     "tvbox-network-homefirst.json": {
-      "sha256": "f6e46a29de6c3744",
-      "bytes": 41692,
+      "sha256": "bf1f06a62f5123c4",
+      "bytes": 41833,
       "sites": 113
     },
     "tvbox-home.json": {
-      "sha256": "4be45866a81f30c6",
-      "bytes": 169557,
+      "sha256": "abcd6ef97a2f7eaf",
+      "bytes": 169699,
       "sites": 475
     },
     "tvbox.json": {
-      "sha256": "760fabc076378b31",
-      "bytes": 419434,
+      "sha256": "6e1ec79766579e15",
+      "bytes": 419576,
       "sites": 1482
     },
     "tvbox-lite.json": {
-      "sha256": "93e09c4245e138c4",
-      "bytes": 148733,
+      "sha256": "79c69cb9e66fc92e",
+      "bytes": 148875,
       "sites": 515
     },
     "tvbox-network.json": {
-      "sha256": "203cde1079ac4d50",
-      "bytes": 41330,
+      "sha256": "50b7ef8559d8c6af",
+      "bytes": 41472,
       "sites": 113
     },
     "tvbox-quality.json": {
-      "sha256": "1a61c2ae24dee624",
-      "bytes": 115977,
-      "sites": 260
+      "sha256": "a939408e141730c2",
+      "bytes": 115505,
+      "sites": 259
     },
     "tvbox-cn-fast.json": {
-      "sha256": "8e98f9144c835706",
-      "bytes": 28536,
+      "sha256": "b135d3109a0f603b",
+      "bytes": 28676,
       "sites": 51
     },
     "tvbox-stable7.json": {
-      "sha256": "380997fa8460fd00",
-      "bytes": 125836,
-      "sites": 356
+      "sha256": "e3e6c5bdae7514e2",
+      "bytes": 123407,
+      "sites": 357
     }
   },
   "assert_passed": true,
   "assert_pass_streak": 0,
-  "play_rate": 0.0976,
-  "false_kill_rate": 0.32,
+  "play_rate": 0.122,
+  "false_kill_rate": 0.3,
   "sources_failed": []
 }

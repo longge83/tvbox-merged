@@ -976,20 +976,17 @@ def build_checks(cfgs, bad, online, proxy):
           "用户点开任何台都是广告",
           "收费 / 导流直播源判定与按族剔除", c_live_shell)
 
-    def c_henan():
-        """河南台专列表：识台、纠错名、只收实测可播，三件事都不能错。"""
+    def c_shandong():
+        """山东台专列表：识台不误收、组播/v6 排除、只收实测可播，三件事都不能错。"""
         import live_audit as LA
         bad = []
-        cases = [
-            ("http://h.example/hls/33/index.m3u8", "河南卫视"),
-            ("http://h.example/hls/49/index.m3u8", "河南卫视高清"),
-            ("https://dxtx.hntv.tv/live/lypd.m3u8", "河南梨园频道"),
-            ("http://x.example/tv/hn.php?id=hnws", "河南卫视"),
-        ]
-        for u, want in cases:
-            got = LA.fix_name("河南卫视", u)
-            if got != want:
-                bad.append("%s 应为 %s，实为 %s" % (u[-24:], want, got))
+        hits = ["山东卫视", "山东教育卫视", "齐鲁频道", "济南电视台", "青岛频道", "SDTV"]
+        for nm in hits:
+            if not LA.SHANDONG_RX.search(nm):
+                bad.append("识台漏掉 %s" % nm)
+        for nm in ("好客山东", "山东风景慢直播", "山东美食"):
+            if LA.SHANDONG_RX.search(nm):
+                bad.append("识台误收 %s" % nm)
         # 组播 / IPv6 不算可播：前者只在当地运营商内网有效，后者本机无出口
         for u, kind in (("http://x/rtp/239.1.1.1:5140", "multicast"),
                         ("http://[2409:8087::1]:80/a.m3u8", "v6")):
@@ -997,25 +994,25 @@ def build_checks(cfgs, bad, online, proxy):
             if ok or k != kind:
                 bad.append("%s 应判 %s，实际 %s/%s" % (u[:26], kind, ok, k))
         # 专列表只收实测可播，且必须是标准 M3U
-        rows = [{"ch": "河南卫视", "url": "http://a/1.m3u8", "ok": True, "rk": (0, 0, -3)},
-                {"ch": "河南卫视", "url": "http://a/2.m3u8", "ok": False, "rk": (9, 5, 0)},
-                {"ch": "河南卫视高清", "url": "http://a/3.m3u8", "ok": True, "rk": (0, 0, -1)}]
-        txt, n = LA.build_henan_m3u(rows, per_ch=6, total=40)
+        rows = [{"ch": "山东卫视", "url": "http://a/1.m3u8", "ok": True, "rk": (0, 0, -3)},
+                {"ch": "山东卫视", "url": "http://a/2.m3u8", "ok": False, "rk": (9, 5, 0)},
+                {"ch": "山东教育卫视", "url": "http://a/3.m3u8", "ok": True, "rk": (0, 0, -1)}]
+        txt, n = LA.build_shandong_m3u(rows, per_ch=6, total=40)
         if not txt.startswith("#EXTM3U") or n != 2:
             bad.append("专列表应只收 2 条可播线路（实际 %d 条）" % n)
         if "http://a/2.m3u8" in txt:
             bad.append("不可播线路混进了专列表")
         # 真实产物过一遍（审计步骤失败时文件不存在，跳过而不是判失败）
-        if os.path.exists("live-henan.m3u"):
-            t = open("live-henan.m3u", encoding="utf-8").read()
+        if os.path.exists("live-shandong.m3u"):
+            t = open("live-shandong.m3u", encoding="utf-8").read()
             if not t.startswith("#EXTM3U") or "#EXTINF" not in t:
-                bad.append("live-henan.m3u 结构不合规")
-        return not bad, ("频道号纠名 + 组播/v6 排除 + 只收实测可播"
+                bad.append("live-shandong.m3u 结构不合规")
+        return not bad, ("识台不误收 + 组播/v6 排除 + 只收实测可播"
                          if not bad else "；".join(bad))
 
-    check("B30", B, "本轮：网上搜到 389 条河南台地址，只有 22 条真出画面，"
-          "且上游把梨园频道错标成「河南卫视」",
-          "河南台识台 / 纠名 / 专列表只收可播", c_henan)
+    check("B30", B, "本轮：直播列表里混着组播内网、IPv6 分片与收费提示视频，"
+          "裸省份关键词还会误收风景慢直播",
+          "山东台识台 / 组播v6 排除 / 专列表只收可播", c_shandong)
 
 
     # ---------- C. 线上线路（可选，需网络） ----------

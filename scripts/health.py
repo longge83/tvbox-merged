@@ -302,24 +302,28 @@ def main():
     }
 
     # 直播源审计：lives 里存的是「列表地址」，客户端点进去才知道里面有什么。
-    # 这一节回答的是「列表里的河南台到底能不能出画面」，而不是「收录了几个列表」。
+    # 这一节回答的是「列表里的山东台到底能不能出画面」，而不是「收录了几个列表」。
     la = common.load_result("live_audit", {}, fresh=True) or {}
     la_rows = la.get("sources") or []
     health["live"] = {
         "ran": bool(la),
-        "henan_playable": la.get("henan_playable"),
-        "henan_main": la.get("henan_main_playable"),
-        "list_lines": la.get("henan_list_lines"),
-        "list_exists": os.path.exists("live-henan.m3u"),
+        "shandong_playable": la.get("shandong_playable"),
+        "shandong_main": la.get("shandong_main_playable"),
+        "list_lines": la.get("shandong_list_lines"),
+        "list_exists": os.path.exists("live-shandong.m3u"),
+        "iptv_exists": os.path.exists("iptv.txt"),
+        "iptv_lines": (sum(1 for l in open("iptv.txt", encoding="utf-8")
+                           if "," in l and l.split(",", 1)[1].startswith("http"))
+                       if os.path.exists("iptv.txt") else 0),
         "sources_total": len(la_rows),
         "sources_ok": sum(1 for s in la_rows if s.get("chans")),
         "shells": [{"name": s.get("name") or s.get("url"),
                     "url": s.get("url"), "ad_ratio": s.get("ad_ratio")}
                    for s in la_rows if s.get("verdict") == "收费广告源"],
-        "henan_sources": [{"name": s.get("name"), "url": s.get("url"),
-                           "ok": s.get("henan_ok")}
-                          for s in sorted(la_rows, key=lambda x: -(x.get("henan_ok") or 0))
-                          if s.get("henan_ok")][:8],
+        "shandong_sources": [{"name": s.get("name"), "url": s.get("url"),
+                              "ok": s.get("shandong_ok")}
+                             for s in sorted(la_rows, key=lambda x: -(x.get("shandong_ok") or 0))
+                             if s.get("shandong_ok")][:8],
         # 历史累计的收费源：本轮探测不到（已从配置删掉）不等于没拦过，
         # 页面上要能区分「本轮新剔除 0 个」和「从来没拦过」。
         "blocklist": len([l for l in
@@ -361,12 +365,16 @@ def main():
         dst = os.path.join("site", name)
         if os.path.exists(dst):
             os.remove(dst)
-    # 河南台专列表：本轮审计没产出可播线路时它不该留在 Pages 上（配置里也不会
+    # 山东台专列表：本轮审计没产出可播线路时它不该留在 Pages 上（配置里也不会
     # 引用它，因为那条 lives 是审计步骤插进去的），先清掉再按存在性复制。
-    if os.path.exists(os.path.join("site", "live-henan.m3u")):
-        os.remove(os.path.join("site", "live-henan.m3u"))
-    if os.path.exists("live-henan.m3u"):
-        shutil.copyfile("live-henan.m3u", os.path.join("site", "live-henan.m3u"))
+    if os.path.exists(os.path.join("site", "live-shandong.m3u")):
+        os.remove(os.path.join("site", "live-shandong.m3u"))
+    if os.path.exists("live-shandong.m3u"):
+        shutil.copyfile("live-shandong.m3u", os.path.join("site", "live-shandong.m3u"))
+    if os.path.exists(os.path.join("site", "iptv.txt")):
+        os.remove(os.path.join("site", "iptv.txt"))
+    if os.path.exists("iptv.txt"):
+        shutil.copyfile("iptv.txt", os.path.join("site", "iptv.txt"))
     for name in report_files:
         src = os.path.join("reports", name)
         if not os.path.exists(src):
@@ -686,29 +694,29 @@ def main():
         p.append("<div class='sub'>暂无历史数据，次日构建后开始积累。</div>")
 
     # 直播源：lives 里只有「列表地址」，能不能播要拆开测才知道。用户投诉的
-    # 「点开河南卫视是黑屏 / 广告」就发生在这里，所以单列一节给实测结论。
+    # 「点开山东卫视是黑屏 / 广告」就发生在这里，所以单列一节给实测结论。
     lv_ = health.get("live") or {}
     if lv_.get("ran") or lv_.get("list_exists"):
         p.append("<h2>直播源 <span class='sub' style='margin:0'>"
-                 "（河南台实测 / 收费源剔除）</span></h2>")
+                 "（山东台实测 / 收费源剔除）</span></h2>")
         p.append("<div class='sub'>lives 里每个条目的 URL 是「频道列表」而不是频道本身，"
-                 "点进去才解析。所以「收了 100 个直播源」不代表能看：实测把 389 条"
-                 "河南台地址逐条往下拉到首个 TS 分片，只有 22 条真出画面，其余是"
+                 "点进去才解析。所以「收了 100 个直播源」不代表能看：实测把候选"
+                 "山东台地址逐条往下拉到首个 TS 分片，只有真出码流的才算可播，其余是"
                  "组播内网地址、签名过期 403、死链，或整站指向同一个「开通 VIP」提示视频。</div>")
         p.append("<div class='cards'>")
-        if lv_.get("henan_playable") is not None:
-            p.append("<div class='card'><div class='k'>河南台可播线路</div>"
+        if lv_.get("shandong_playable") is not None:
+            p.append("<div class='card'><div class='k'>山东台可播线路</div>"
                      "<div class='v ok'>%s</div><div class='n'>实测出码流（含各地方台）</div></div>"
-                     % esc(lv_.get("henan_playable")))
-            p.append("<div class='card'><div class='k'>其中河南卫视</div>"
+                     % esc(lv_.get("shandong_playable")))
+            p.append("<div class='card'><div class='k'>其中山东卫视</div>"
                      "<div class='v %s'>%s</div><div class='n'>含高清，同名可逐条切换</div></div>"
-                     % ("ok" if (lv_.get("henan_main") or 0) else "bad",
-                        esc(lv_.get("henan_main") or 0)))
-        p.append("<div class='card'><div class='k'>自建专列表</div>"
+                     % ("ok" if (lv_.get("shandong_main") or 0) else "bad",
+                        esc(lv_.get("shandong_main") or 0)))
+        p.append("<div class='card'><div class='k'>山东台自建专列表</div>"
                  "<div class='v %s'>%s</div><div class='n'>%s</div></div>"
                  % ("ok" if lv_.get("list_exists") else "warn",
                     esc(lv_.get("list_lines") or 0) + " 条",
-                    "已置顶到 lives 第一位" if lv_.get("list_exists") else "本轮未生成"))
+                    "已置顶到 lives 第二位" if lv_.get("list_exists") else "本轮未生成"))
         p.append("<div class='card'><div class='k'>剔除收费 / 导流源</div>"
                  "<div class='v %s'>%s</div><div class='n'>%s</div></div>"
                  % ("ok" if not lv_.get("shells") else "warn",
@@ -717,14 +725,20 @@ def main():
         p.append("</div>")
 
         if lv_.get("list_exists"):
-            p.append("<p class='links'>专列表直链：<a href='live-henan.m3u'>live-henan.m3u</a> "
+            p.append("<p class='links'>山东台专列表：<a href='live-shandong.m3u'>live-shandong.m3u</a> "
                      "—— 只收本轮实测出码流的线路，同名频道按线路编号排列，"
                      "客户端里逐条切换即可。<span class='sub'>（每日重建；本轮没测到可播线路时"
                      "保留上一版，绝不用空列表覆盖）</span></p>")
+        if lv_.get("iptv_exists"):
+            p.append("<p class='links'>山东联通精选（置顶第一）：<a href='iptv.txt'>iptv.txt</a> "
+                     "—— 央视 / 卫视 / 山东 / 稳定影视剧场，取自 ffmpeg 实测线路库并按成功率与"
+                     "广电 CDN 择优，共 %s 条线路，适配山东联通宽带。"
+                     "<span class='sub'>（每日重建，失败时绝不覆盖上一版）</span></p>"
+                     % esc(lv_.get("iptv_lines") or 0))
 
-        if lv_.get("henan_sources"):
-            p.append("<table><tr><th>含可播河南台的上游列表</th><th>可播线路</th></tr>")
-            for s in lv_["henan_sources"]:
+        if lv_.get("shandong_sources"):
+            p.append("<table><tr><th>含可播山东台的上游列表</th><th>可播线路</th></tr>")
+            for s in lv_["shandong_sources"]:
                 p.append("<tr><td>%s<div class='sub'><code>%s</code></div></td>"
                          "<td>%s</td></tr>" % (esc(s["name"]), esc(s["url"][:96]),
                                                esc(s["ok"])))

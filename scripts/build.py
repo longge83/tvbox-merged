@@ -70,7 +70,7 @@ def load_sources():
 
 def load_live_sources():
     """独立直播列表（名称|URL）。sources.txt 里的上游只能顺带继承它们的 lives
-    字段，实测可播但没有配置可挂的直播列表（河南台专线、白名单库等）在这里补。"""
+    字段，实测可播但没有配置可挂的直播列表（山东台专线、白名单库等）在这里补。"""
     path = os.environ.get("LIVE_SOURCES_FILE", "live_sources.txt")
     out = []
     if not os.path.exists(path):

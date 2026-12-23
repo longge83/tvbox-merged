@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="山东卫视" group-title="山东",山东卫视
+http://221.226.51.220:50081/newlive/live/hls/34/live.m3u8
+#EXTINF:-1 tvg-name="山东卫视" group-title="山东",山东卫视·2
+http://183.11.239.36:808/hls/43/index.m3u8
+#EXTINF:-1 tvg-name="山东卫视" group-title="山东",山东卫视·3
+http://112.123.243.37:50085/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0

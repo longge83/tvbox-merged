@@ -2,31 +2,28 @@
   "date": "2026-12-23",
   "env": {
     "env": "github-actions",
-    "runner": "51220295001",
+    "runner": "51467801393",
     "proxy": false,
-    "generated": "2026-12-23 01:43:51 UTC"
+    "generated": "2026-12-23 23:58:54 UTC"
   },
   "files": 13,
   "refreshed": [
-    "home-sites.txt"
-  ],
-  "stale": [
-    "tvbox.json",
-    "tvbox-lite.json",
-    "tvbox-network.json",
-    "tvbox-home.json",
-    "tvbox-full-homefirst.json",
-    "tvbox-lite-homefirst.json",
-    "tvbox-network-homefirst.json",
-    "tvbox-quality.json",
-    "tvbox-cn-fast.json",
-    "tvbox-stable7.json",
     "health.json",
-    "stable.json"
+    "home-sites.txt",
+    "stable.json",
+    "tvbox-cn-fast.json",
+    "tvbox-full-homefirst.json",
+    "tvbox-home.json",
+    "tvbox-lite-homefirst.json",
+    "tvbox-lite.json",
+    "tvbox-network-homefirst.json",
+    "tvbox-network.json",
+    "tvbox-quality.json",
+    "tvbox-stable7.json",
+    "tvbox.json"
   ],
-  "noversion_stale": [
-    "home-sites.txt"
-  ],
+  "stale": [],
+  "noversion_stale": [],
   "mirror_stale": {},
   "attempts": 3
 }

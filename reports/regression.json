@@ -2,9 +2,9 @@
   "date": "2026-12-23",
   "env": {
     "env": "github-actions",
-    "runner": "51217752924",
+    "runner": "51220295001",
     "proxy": false,
-    "generated": "2026-12-23 01:26:29 UTC"
+    "generated": "2026-12-23 01:42:16 UTC"
   },
   "passed": false,
   "total": 47,
@@ -292,7 +292,7 @@
       "origin": "每轮交付前的基础检查",
       "title": "全部 scripts/*.py 可编译",
       "ok": true,
-      "detail": "27 个脚本全部编译通过",
+      "detail": "26 个脚本全部编译通过",
       "critical": true
     },
     {
@@ -434,9 +434,9 @@
       "id": "B30",
       "group": "构建链路",
       "origin": "本轮：直播列表里混着组播内网、IPv6 分片与收费提示视频，裸省份关键词还会误收风景慢直播",
-      "title": "山东台识台 / 组播v6 排除 / 专列表只收可播",
+      "title": "山东台识台 / 组播v6 排除",
       "ok": true,
-      "detail": "识台不误收 + 组播/v6 排除 + 只收实测可播",
+      "detail": "识台不误收 + 组播/v6 排除",
       "critical": true
     }
   ]

@@ -2,21 +2,21 @@
 # 等级：ok=首页影片列表实测非空 / likely=爬虫jar与首页配置均有效(含同jar推断) /
 #       classes_only=只返回分类（首页可能空）
 # 判定环境：github-actions | 同 jar 推断召回：276
-# 生成时间：2026-12-27 23:23 UTC
+# 生成时间：2026-12-29 02:41 UTC
 
 ok            | ikun | 采集 | 首页影片 20 条 via ac=list
 ok            | 优质 | 采集 | 首页影片 20 条 via ac=list
 ok            | 光速 | 采集 | 首页影片 20 条 via ac=list
 ok            | 天堂 | 采集 | 首页影片 20 条 via ac=list
 ok            | 如意 | 采集 | 首页影片 20 条 via ac=list
-ok            | 影视 | 暴風[直连] | 首页影片 20 条 via ac=videolist&pg=1
+ok            | 影视 | 暴風[直连] | 首页影片 20 条 via ac=list
 ok            | 影视 • 360 | 首页影片 20 条 via ac=list
 ok            | 影视 • 天涯 | 首页影片 20 条 via ac=list
 ok            | 影视 • 尤酷[直连] | 首页影片 20 条 via ac=list
 ok            | 影视 • 巨量 | 首页影片 20 条 via ac=list
 ok            | 影视 • 建安 | 首页影片 20 条 via ac=list
 ok            | 影视 • 星光4K[直连] | 首页影片 20 条 via ac=videolist&pg=1
-ok            | 影视 • 暴風[直连] | 首页影片 20 条 via ac=videolist&pg=1
+ok            | 影视 • 暴風[直连] | 首页影片 20 条 via ac=list
 ok            | 影视 • 最大 | 首页影片 20 条 via ac=list
 ok            | 影视 • 极速[直连] | 首页影片 20 条 via ac=list
 ok            | 影视 • 率率[直连] | 首页影片 20 条 via ac=list
@@ -30,77 +30,88 @@ ok            | 牛牛 | 采集 | 首页影片 20 条 via ac=list
 ok            | 百度 | 采集 | 首页影片 20 条 via ac=list
 ok            | 索尼 | 采集 | 首页影片 20 条 via ac=list
 ok            | 红牛 | 采集 | 首页影片 20 条 via ac=list
-ok            | 艾旦 | 采集 | 首页影片 20 条 via ac=videolist&pg=1
+ok            | 艾旦 | 采集 | 首页影片 20 条 via ac=list
 ok            | 豪华 | 采集 | 首页影片 20 条 via ac=list
 ok            | 速播 | 采集 | 首页影片 20 条 via ac=list
-ok            | 量子 | 采集 | 首页影片 20 条 via ac=videolist&pg=1
+ok            | 量子 | 采集 | 首页影片 20 条 via ac=list
 ok            | 金鹰 | 采集 | 首页影片 20 条 via ac=list
 ok            | 闪电资源(切) | 首页影片 20 条 via ac=list
 ok            | 非凡 | 采集 | 首页影片 20 条 via ac=list
 ok            | 鸭鸭 | 采集 | 首页影片 20 条 via ac=list
-ok            | 🌪️暴风影音 | 首页影片 20 条 via ac=videolist&pg=1
+ok            | 🌪️暴风影音 | 首页影片 20 条 via ac=list
 ok            | 🐯虎牙采集 | 首页影片 20 条 via ac=list
-ok            | 🥑┃量子┃资源 | 首页影片 20 条 via ac=videolist&pg=1
+ok            | 🥑┃量子┃资源 | 首页影片 20 条 via ac=list
 ok            | 🧞无广┃[采集] | 首页影片 20 条 via ac=list
-likely        | ⚡┃闪电┃优汐 | jar: ext:内嵌配置
-likely        | ⚡秒播┃影视 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 人人影视 | jar:HTTP 200 (zip) ext:json keys:分类
-likely        | 全网看 | jar:HTTP 200 (zip) ext:json keys:分类
-likely        | 农民影视 | jar:HTTP 200 (zip) ext:json keys:分类
-likely        | 大白鲨 | jar:HTTP 200 (zip) ext:json keys:分类
-likely        | 奇迹影视 | jar:HTTP 200 (zip) ext:json keys:分类
-likely        | 星辰影院 | jar:HTTP 200 (zip) ext:json keys:分类
-likely        | 来看点播 | jar:HTTP 200 (zip) ext:json keys:分类
-likely        | 欧乐影视 | jar:HTTP 200 (zip) ext:json keys:分类
-likely        | 毒舌影视 | jar:HTTP 200 (zip) ext:json keys:分类
-likely        | 熊猫影视 | jar:HTTP 200 (zip) ext:json keys:分类
-likely        | 狐狸君 | jar:HTTP 200 (zip) ext:json keys:分类
-likely        | 瓜籽影院 | jar:HTTP 200 (zip) ext:json keys:分类
-likely        | 秒看 | jar: ext:内嵌配置
-likely        | 策弛影视 | jar:HTTP 200 (zip) ext:json keys:分类
-likely        | 茶杯狐影视 | jar:HTTP 200 (zip) ext:json keys:分类
-likely        | 飞快影视 | jar:HTTP 200 (zip) ext:json keys:首页,分类
-likely        | 🅱哔哔合集┃弹幕 | jar: ext:内嵌配置
-likely        | 🌟星丫┃短剧 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 🌻瓜子┃影视 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 🌿木兮┃影视 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 🍊太奇┃影视 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 🍏苹果┃影视 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 🍒红果┃短剧 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 🎃南瓜┃影视 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 🎧┃明星┃MV | jar: ext:内嵌配置
-likely        | 🎭剧圈┃影视 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 💃糖豆┃舞蹈 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 💓Emby001┃4K💓 | jar: ext:内嵌配置
-likely        | 💥太奇┃秒播💥 | jar: ext:内嵌配置
-likely        | 💥粉猪┃秒播💥 | jar: ext:内嵌配置
-likely        | 💥黄人┃秒播💥 | jar: ext:内嵌配置
-likely        | 📚┃初中┃教育 | jar: ext:内嵌配置
-likely        | 📚初中┃课堂📚 | jar: ext:内嵌配置
-likely        | 📚小学┃课堂📚 | jar: ext:内嵌配置
-likely        | 📚高中┃课堂📚 | jar: ext:内嵌配置
-likely        | 📤推送┃授权 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 📱MiNO┃影视 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 🖍︎┃蜡笔┃影视 | jar: ext:内嵌配置
-likely        | 🥣稀饭┃动漫 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 🦢大鹅┃影视 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 🧚次元┃动漫 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 123 • 4K | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 234|网站 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 360|网站 | jar:HTTP 200 (zip) ext:json keys:class,list
-likely        | AList · AweSomeGuard | jar: ext:内嵌配置
-likely        | New6V • 磁力 | jar:HTTP 200 (zip) ext:text 46730 chars
-likely        | YY|直播 | jar:HTTP 200 (zip) ext:text 56677 chars
-likely        | ⚽┆看球┆体育 | jar:HTTP 200 (zip) ext:text 58560 chars
-likely        | ⚽瓜子┃体育 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | ✌️┃再来┃APP | jar: ext:内嵌配置
 likely        | 一帆影视 | jar:HTTP 200 (zip) ext:json keys:分类
 likely        | 七味 • 4K | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 三九|网站 | jar:HTTP 200 (zip) ext:json keys:分类
-likely        | 世界 • APP | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 修罗|网站 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 八零 • 4K | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 六维 • 4K | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 农民影视 | jar:HTTP 200 (zip) ext:json keys:分类
+likely        | 厂长 • 影视 | jar:HTTP 200 (zip) ext:text 2069 chars
+likely        | 喝茶影视 | jar:HTTP 200 (zip) ext:json keys:分类
+likely        | 大白鲨 | jar:HTTP 200 (zip) ext:json keys:分类
+likely        | 奇迹影视 | jar:HTTP 200 (zip) ext:json keys:分类
+likely        | 星梦 • APP | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 来看点播 | jar:HTTP 200 (zip) ext:json keys:分类
+likely        | 果果 • 短剧 | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 欧乐影视 | jar:HTTP 200 (zip) ext:json keys:分类
+likely        | 毒舌影视 | jar:HTTP 200 (zip) ext:json keys:分类
+likely        | 永乐 • 影视 | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 熊猫影视 | jar:HTTP 200 (zip) ext:json keys:分类
+likely        | 狐狸君 | jar:HTTP 200 (zip) ext:json keys:分类
+likely        | 王子 • APP | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 秀儿影院 | jar:HTTP 200 (zip) ext:json keys:分类
+likely        | 秒看 | jar: ext:内嵌配置
+likely        | 立播 • 4K | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 策弛影视 | jar:HTTP 200 (zip) ext:json keys:分类
+likely        | 茉莉 • 4K | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 茶杯狐影视 | jar:HTTP 200 (zip) ext:json keys:分类
+likely        | 面包 • 影视 | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 飞宇影院 | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 马猴 • APP | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 🌕️┆片单┆精选 | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 🌸┆花卷┆4K | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 🍅┆红红┆短剧 | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 🍉┆瓜子┆影视 | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 🍚┃干饭┃APP | jar: ext:内嵌配置
+likely        | 🎓┆高中┆课堂 | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 🎧┃明星┃MV | jar: ext:内嵌配置
+likely        | 🎨┆笔触┆琉璃 | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 🐅┆虎斑┆4K | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 🐾┆珈珈┆搜索 | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 👽️┆玩偶┆4K | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 💓Emby001┃4K💓 | jar: ext:内嵌配置
+likely        | 💥太奇┃秒播💥 | jar: ext:内嵌配置
+likely        | 💥师兄┃秒播💥 | jar: ext:内嵌配置
+likely        | 💥柚子┃秒播💥 | jar: ext:内嵌配置
+likely        | 📐┆初中┆课堂 | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 📚┃初中┃课堂 | jar: ext:内嵌配置
+likely        | 📚┃高中┃教育 | jar: ext:内嵌配置
+likely        | 📚┃高中┃课堂 | jar: ext:内嵌配置
+likely        | 📚初中┃课堂📚 | jar: ext:内嵌配置
+likely        | 📚少儿┃教育📚 | jar: ext:内嵌配置
+likely        | 🖍︎┃蜡笔┃影视 | jar: ext:内嵌配置
+likely        | 😉┆光鸭┆4K | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 😎┆123┆4K | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 🤣┃动漫┃巴士 | jar: ext:text 24832 chars
+likely        | 🤭┆傻样┆4K | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 🥥┆椰子┆4K | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 🧒┆少儿┆教育 | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 🫐┆三六┆影视 | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 🫧┆泡沫┆4K | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 234|网站 | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 360|网站 | jar:HTTP 200 (zip) ext:json keys:class,list
+likely        | AList · AweSomeGuard | jar: ext:内嵌配置
+likely        | YY|直播 | jar:HTTP 200 (zip) ext:text 56675 chars
+likely        | ⚡秒播┃影视 | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | ⚽叭叭┃体育 | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | ⚽瓜子┃体育 | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 世界 • APP | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 人人影视 | jar:HTTP 200 (zip) ext:json keys:分类
+likely        | 修罗|网站 | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 全网看 | jar:HTTP 200 (zip) ext:json keys:分类
+likely        | 八零 • 4K | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 初中 • 课堂 · 127.0.0.1 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 初中 • 课堂 · 127.0.0.1 (2) | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 剧圈 • APP · 124.221.3.182 | jar:HTTP 200 (zip) ext:内嵌配置
@@ -113,12 +124,10 @@ likely        | 华谊 • APP · 1851089669.cdn.12 | jar:HTTP 200 (zip) ext:内
 likely        | 华谊 • APP · 9877.kstore.space | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 华谊|软件 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 南瓜|软件 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 厂长 • 影视 | jar:HTTP 200 (zip) ext:text 2069 chars
 likely        | 双星 • 动漫 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 咕咕 • 动漫 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 多多 • 4K · tv.yydsys.top | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 多多 • 4K · tv.yydsys.top (2) | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 多多 • APP | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 天堂 • APP · dyttandroid04-137 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 天堂 • APP · 9877.kstore.space | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 天堂|软件 | jar:HTTP 200 (zip) ext:内嵌配置
@@ -130,7 +139,6 @@ likely        | 小镇影视 | jar:HTTP 200 (zip) ext:json keys:分类
 likely        | 少儿 • 教育 · 127.0.0.1 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 少儿 • 教育 · 127.0.0.1 (2) | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 巴士 • 动漫 · dmbus.cc | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 布布 • APP | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 师兄 • APP | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 应用商店 | jar:HTTP 200 (zip) ext:json list 4
 likely        | 快映 • 4K · xsayang.fun | jar:HTTP 200 (zip) ext:内嵌配置
@@ -139,24 +147,19 @@ likely        | 應用商店 · raw.githubusercontent | jar:HTTP 200 (zip) ext:j
 likely        | 應用商店 · raw.githubusercontent | jar:HTTP 200 (zip) ext:json list 4
 likely        | 手机┃推送 | jar: ext:内嵌配置
 likely        | 指南 • 4K · 4kzn.com | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 指南|网站 | jar:HTTP 200 (zip) ext:text 57914 chars
+likely        | 指南|网站 | jar:HTTP 200 (zip) ext:text 57894 chars
 likely        | 文才|软件 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 旺旺 • 影视 | jar:HTTP 200 (zip) ext:text 415 chars
-likely        | 星梦 • APP | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 星辰影院 | jar:HTTP 200 (zip) ext:json keys:分类
 likely        | 木偶 • 4K · 123.666291.xyz | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 木偶 • 4K · 123.666291.xyz (2) | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 果果 • 短剧 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 橘汁 • APP · 1848463092.cdn.12 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 橘汁 • APP · 9877.kstore.space | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 橘汁|软件 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 永乐 • 影视 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 永乐|网站 | jar:HTTP 200 (zip) ext:json keys:分类
 likely        | 河豚|软件 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 泡沫 • 4K | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 灵虎|软件 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 热播 • APP · v.rbotv.cn | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 热播 • APP · v.rbotv.cn (2) | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 王子 • APP | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 王子|软件 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 玩偶 • 4K · wogg.live | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 玩偶 • 4K · wogg.live (2) | jar:HTTP 200 (zip) ext:内嵌配置
@@ -165,13 +168,11 @@ likely        | 番社 • 动漫 · dora.xiaoxinbk.com | jar:HTTP 200 (zip) ext
 likely        | 番社 • 动漫 · dora.xiaoxinbk.com | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 种子 • 4K · seedog.cc | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 种子 • 4K · sidhub.cc | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 立播 • 4K | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 花卷 • 4K · hjzhencai.top | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 花卷 • 4K · hjzhencai.top (2) | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 苹果 • APP · xpgandroid03-1372 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 苹果 • APP · 9877.kstore.space | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 苹果|软件 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 茉莉 • 4K | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 茉莉 • APP · allinadmin.oss-cn | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 茉莉 • APP · 150.158.52.248 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 茉莉|软件 | jar:HTTP 200 (zip) ext:内嵌配置
@@ -181,7 +182,7 @@ likely        | 蓝鸟 • APP · 150.158.52.248 | jar:HTTP 200 (zip) ext:内嵌
 likely        | 蓝鸟|软件 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 蓝鹰 • APP · xinlanyinghb.oss- | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 蓝鹰 • APP · 9877.kstore.space | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 虎丫|直播 | jar:HTTP 200 (zip) ext:text 55608 chars
+likely        | 虎丫|直播 | jar:HTTP 200 (zip) ext:text 55640 chars
 likely        | 虎斑 • 4K · xhban.xyz | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 虎斑 • 4K · xhban.xyz (2) | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 视频 | Youtube[jar] · Youtube | jar:HTTP 200 (zip) ext:内嵌配置
@@ -189,93 +190,107 @@ likely        | 视频 | Youtube[jar] · Youtube  | jar:HTTP 200 (zip) ext:内�
 likely        | 迅雷吧 • 磁力 · xunlei8.me | jar:HTTP 200 (zip) ext:text 26464 chars
 likely        | 迅雷吧 • 磁力 · xunlei8.me (2) | jar:HTTP 200 (zip) ext:text 26464 chars
 likely        | 追追|网站 | jar:HTTP 200 (zip) ext:text 59722 chars
-likely        | 逗鱼|直播 | jar:HTTP 200 (zip) ext:text 55520 chars
+likely        | 逗鱼|直播 | jar:HTTP 200 (zip) ext:text 55508 chars
 likely        | 金牌|软件 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 闪电 • 4K · sd.sduc.live | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 闪电 • 4K · shandian.blog | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 雪糕|网站 | jar:HTTP 200 (zip) ext:json keys:分类
-likely        | 面包 • 影视 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 飞宇影院 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 马猴 • APP | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 飞快影视 | jar:HTTP 200 (zip) ext:json keys:首页,分类
+likely        | 饭团|网站 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 高中 • 课堂 · 127.0.0.1 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 高中 • 课堂 · 127.0.0.1 (2) | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 魔方 • APP | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 魔都|网站 | jar:HTTP 200 (zip) ext:json keys:class,list
+likely        | 🅱哔哔合集┃弹幕 | jar: ext:内嵌配置
 likely        | 🅱哔哔演唱会┃弹幕 | jar: ext:内嵌配置
 likely        | 🇰🇷韩剧┃影视 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 🌀咕噜┃影视 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 🌈┆七味┆4K | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 🌍世界┃影视 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 🌏金牌┃1080P | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 🌕️┆片单┆精选 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 🌞半日┃影视 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 🌸┆花卷┆4K | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 🌟星丫┃短剧 | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 🌻瓜子┃影视 | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 🌿木兮┃影视 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 🍀┆多多┆4K | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 🍅┆红红┆短剧 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 🍉┆瓜子┆影视 | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 🍊太奇┃影视 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 🍊橘子┃影视 | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 🍏苹果┃影视 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 🍒咖啡┃老剧 | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 🍒红果┃短剧 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 🍓┆热播┆APP | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 🍙┆糯米┆影视 | jar:HTTP 200 (zip) ext:text 415 chars
-likely        | 🍚┃干饭┃APP | jar: ext:内嵌配置
 likely        | 🍭┆Tiu6┆搜索 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 🎓┆高中┆课堂 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 🎨┆笔触┆琉璃 | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 🎃南瓜┃影视 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 🎬┆流映┆4K | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 🎬豆瓣┃推荐反馈群：https://t.me/diaos | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 🎭剧圈┃影视 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 🎮游戏┃直播 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 🎯荐片┃影视 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 🎵库库┃音乐 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 🎶明星┃MV · szyyds.cn | jar: ext:内嵌配置
-likely        | 🎼┆无损┆音乐 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 🏭┆厂长┆影视 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 🐅┆虎斑┆4K | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 🐌┆蜗牛┆4K | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 🐳┆星鲸┆动漫 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 🐾┆珈珈┆搜索 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 👀┆观影┆4K | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 👽玩偶哥哥┃4K弹幕 · WoGGGuard | jar: ext:内嵌配置
-likely        | 👽️┆玩偶┆4K | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 💥师兄┃秒播💥 | jar: ext:内嵌配置
-likely        | 💥柚子┃秒播💥 | jar: ext:内嵌配置
+likely        | 💃糖豆┃舞蹈 | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 💥粉猪┃秒播💥 | jar: ext:内嵌配置
+likely        | 💥黄人┃秒播💥 | jar: ext:内嵌配置
 likely        | 💫┆八零┆4K | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 📐┆初中┆课堂 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 📚┃初中┃课堂 | jar: ext:内嵌配置
+likely        | 📚┃初中┃教育 | jar: ext:内嵌配置
+likely        | 📚┃小学┃教育 | jar: ext:内嵌配置
 likely        | 📚┃小学┃课堂 | jar: ext:内嵌配置
 likely        | 📚┃少儿┃教育 · img2.gelonghui.com | jar: ext:内嵌配置
 likely        | 📚┃少儿┃教育 · nos.netease.com | jar: ext:内嵌配置
-likely        | 📚┃高中┃教育 | jar: ext:内嵌配置
-likely        | 📚┃高中┃课堂 | jar: ext:内嵌配置
 likely        | 📚┆小学┆课堂 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 📚初中┃课堂 · szyyds.cn | jar: ext:内嵌配置
 likely        | 📚小学┃课堂 · szyyds.cn | jar: ext:内嵌配置
+likely        | 📚小学┃课堂📚 | jar: ext:内嵌配置
 likely        | 📚少儿┃教育 · szyyds.cn | jar: ext:内嵌配置
-likely        | 📚少儿┃教育📚 | jar: ext:内嵌配置
 likely        | 📚高中┃课堂 · szyyds.cn | jar: ext:内嵌配置
+likely        | 📤推送┃授权 | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 📱MiNO┃影视 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 📺┆立播┆4K | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 📺电视┃直播 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 😉┆光鸭┆4K | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 😎┆123┆4K | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 🤣┃动漫┃巴士 | jar: ext:text 24852 chars
-likely        | 🤭┆傻样┆4K | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 🥥┆椰子┆4K | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 🧒┆少儿┆教育 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 🪵┆木偶┆4K | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 🫐┆三六┆影视 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 🫧┆泡沫┆4K | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | ⚽叭叭┃体育 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 喝茶影视 | jar:HTTP 200 (zip) ext:json keys:分类
-likely        | 秀儿影院 | jar:HTTP 200 (zip) ext:json keys:分类
-likely        | 🐾┃酷狗┃音乐 | jar: ext:内嵌配置
-likely        | 💥追剧┃秒播💥 | jar: ext:内嵌配置
-likely        | 📚┃小学┃教育 | jar: ext:内嵌配置
 likely        | 😌┃行动┃APP | jar: ext:内嵌配置
 likely        | 🚑急救┃知识 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 🥣┃一碗┃APP | jar: ext:内嵌配置
+likely        | 🥣稀饭┃动漫 | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | 🥤汽水┃音乐 | jar:HTTP 200 (zip) ext:内嵌配置
-likely        | 🧲新6V┃磁力 | jar: ext:text 46730 chars
+likely        | 🦢大鹅┃影视 | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 🧚次元┃动漫 | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | New6V • 磁力 | jar:HTTP 200 (zip) ext:text 46625 chars
+likely        | ⚡┃闪电┃优汐 | jar: ext:内嵌配置
+likely        | ⚽┆看球┆体育 | jar:HTTP 200 (zip) ext:text 57964 chars
+likely        | 多多 • APP | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 布布 • APP | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 瓜籽影院 | jar:HTTP 200 (zip) ext:json keys:分类
+likely        | 🎼┆无损┆音乐 | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 🐾┃酷狗┃音乐 | jar: ext:内嵌配置
+likely        | 👀┆观影┆4K | jar:HTTP 200 (zip) ext:内嵌配置
+likely        | 💥追剧┃秒播💥 | jar: ext:内嵌配置
+likely        | 📚高中┃课堂📚 | jar: ext:内嵌配置
+likely        | 🥣┃一碗┃APP | jar: ext:内嵌配置
+likely        | 🧲新6V┃磁力 | jar: ext:text 46625 chars
+likely        | 🪵┆木偶┆4K | jar:HTTP 200 (zip) ext:内嵌配置
 likely        | ⛰️┆云岫┆4K | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
 likely        | ❄️┆寒知┆别意 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
+likely        | 🌠┆星绘┆动漫 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
+likely        | 🌳┆南枝┆APP | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
+likely        | 🌼┆棠梨┆4K | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
+likely        | 🍃┆等风┆4K | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
+likely        | 🍵┆煮雪┆4K | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
+likely        | 🎋┆竹隐┆APP | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
+likely        | 🏛️┆玉阶┆APP | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
+likely        | 🏞️┆长泽┆4K | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
+likely        | 🕺┆曼波┆动漫 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
+likely        | 😴┆打盹┆动漫 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
+likely        | 🛏️┆赖床┆4K | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
+likely        | 🤪┆摆烂┆4K | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
+likely        | 🥹┆泪鉴┆真心 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
+likely        | 🦉┆夜猫┆4K | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
+likely        | 🧩┆拼图┆4K | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
+likely        | 🪁┆纸鸢┆动漫 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
+likely        | 🪔┆香篆┆APP | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
+likely        | 🫖┆歇会┆4K | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
+likely        | 🫠┆上头┆4K | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
 likely        | 七猫漫|短剧 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
 likely        | 兔兔|儿歌 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
 likely        | 咖啡|体育 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
@@ -299,33 +314,11 @@ likely        | 追剧|软件 | jar:HTTP 200 (zip) ext:同 jar 已有可用站�
 likely        | 零七|软件 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
 likely        | 飞球|体育 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
 likely        | 黄人|软件 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
-likely        | 🌠┆星绘┆动漫 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
-likely        | 🌳┆南枝┆APP | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
 likely        | 🌺┆疏影┆APP | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
-likely        | 🌼┆棠梨┆4K | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
-likely        | 🍃┆等风┆4K | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
-likely        | 🍚┆开饭┆4K | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
 likely        | 🍠┆番薯┆动漫 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
-likely        | 🍵┆煮雪┆4K | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
-likely        | 🎋┆竹隐┆APP | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
-likely        | 🏛️┆玉阶┆APP | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
-likely        | 🏞️┆长泽┆4K | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
 likely        | 🐤┆咕咕┆动漫 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
-likely        | 🐷猪猪┃影视 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
 likely        | 💃┆韩圈┆影视 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
 likely        | 💧┆沐辞┆APP | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
-likely        | 📺追剧┃影视 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
-likely        | 🕺┆曼波┆动漫 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
-likely        | 😴┆打盹┆动漫 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
-likely        | 🛏️┆赖床┆4K | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
-likely        | 🤪┆摆烂┆4K | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
-likely        | 🥹┆泪鉴┆真心 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
-likely        | 🦉┆夜猫┆4K | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
-likely        | 🧩┆拼图┆4K | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
-likely        | 🪁┆纸鸢┆动漫 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
-likely        | 🪔┆香篆┆APP | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
-likely        | 🫖┆歇会┆4K | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
-likely        | 🫠┆上头┆4K | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
 likely        | 1905 • 影视 · Web1905 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
 likely        | 1905 • 影视 · Web1905 (2) | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
 likely        | 6V|磁力 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
@@ -366,6 +359,7 @@ likely        | 兔小贝|儿歌 | jar:HTTP 200 (zip) ext:同 jar 已有可用�
 likely        | 养生 • 知识 · YST | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
 likely        | 养生 • 知识 · YST (2) | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
 likely        | 剧迷|软件 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
+likely        | 半夏|短剧 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
 likely        | 博看 • 听书 · TingBokan | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
 likely        | 博看 • 听书 · TingBokan (2) | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
 likely        | 博看|听书 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
@@ -464,6 +458,7 @@ likely        | 看么|软件 | jar:HTTP 200 (zip) ext:同 jar 已有可用站�
 likely        | 看剧 • 影视 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
 likely        | 看剧|软件 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
 likely        | 看客|网站 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
+likely        | 看看|网站 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
 likely        | 科普 | 急救[jar] · FirstAid | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
 likely        | 科普 | 急救[jar] · FirstAid (2) | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
 likely        | 秒播|软件 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
@@ -515,6 +510,7 @@ likely        | 🌟┆星河┆共影 | jar:HTTP 200 (zip) ext:同 jar 已有�
 likely        | 🌾麦田┃影视 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
 likely        | 🍉┆西瓜┆动漫 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
 likely        | 🍊┆青柚┆4K | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
+likely        | 🍚┆开饭┆4K | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
 likely        | 🍡麻花┃1080P | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
 likely        | 🍼┆设置┆中心 | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]
 likely        | 🎆┆花火┆APP | jar:HTTP 200 (zip) ext:同 jar 已有可用站点，推断内置首页可用 [推断]

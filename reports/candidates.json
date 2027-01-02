@@ -1,102 +1,30 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "env": {
     "env": "github-actions",
-    "runner": "53071559562",
+    "runner": "53231935733",
     "proxy": false,
-    "generated": "2027-01-01 01:49:20 UTC"
+    "generated": "2027-01-02 01:51:50 UTC"
   },
-  "baseline_sites": 1551,
-  "candidates_found": 146,
-  "candidates_evaluated": 80,
-  "candidates_usable": 17,
-  "candidates_failed": 63,
+  "baseline_sites": 1547,
+  "candidates_found": 79,
+  "candidates_evaluated": 69,
+  "candidates_usable": 8,
+  "candidates_failed": 61,
   "min_new_sites": 3,
-  "elapsed_sec": 16.2,
+  "elapsed_sec": 19.6,
   "candidates": [
-    {
-      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/单仓聚合.json",
-      "sources": [
-        "Lightconer/tvbox-ysc-config"
-      ],
-      "ok": true,
-      "sites": 624,
-      "new_sites": 254,
-      "new_cms": 26,
-      "lives": 21,
-      "parses": 82
-    },
-    {
-      "url": "https://raw.githubusercontent.com/davidlee6628/ssr/main/ts888.json",
-      "sources": [
-        "davidlee6628/ssr"
-      ],
-      "ok": true,
-      "sites": 233,
-      "new_sites": 227,
-      "new_cms": 131,
-      "lives": 1,
-      "parses": 6
-    },
-    {
-      "url": "https://raw.githubusercontent.com/HowKongFish/tvbox-json/main/merged.json",
-      "sources": [
-        "HowKongFish/tvbox-json"
-      ],
-      "ok": true,
-      "sites": 178,
-      "new_sites": 161,
-      "new_cms": 161,
-      "lives": 0,
-      "parses": 30
-    },
     {
       "url": "https://qist.wyfc.qzz.io/jsm.json",
       "sources": [
         "qist/tvbox"
       ],
       "ok": true,
-      "sites": 158,
-      "new_sites": 140,
+      "sites": 153,
+      "new_sites": 137,
       "new_cms": 37,
       "lives": 5,
       "parses": 8
-    },
-    {
-      "url": "https://raw.githubusercontent.com/apaodh/apaodh/main/backups/my.json",
-      "sources": [
-        "apaodh/apaodh"
-      ],
-      "ok": true,
-      "sites": 100,
-      "new_sites": 98,
-      "new_cms": 0,
-      "lives": 1,
-      "parses": 0
-    },
-    {
-      "url": "https://raw.githubusercontent.com/chitue/dongliTV/main/api.json",
-      "sources": [
-        "chitue/dongliTV"
-      ],
-      "ok": true,
-      "sites": 93,
-      "new_sites": 88,
-      "new_cms": 15,
-      "lives": 12,
-      "parses": 9
-    },
-    {
-      "url": "https://raw.githubusercontent.com/davidlee6628/ssr/main/ct.json",
-      "sources": [
-        "davidlee6628/ssr"
-      ],
-      "ok": true,
-      "sites": 75,
-      "new_sites": 75,
-      "new_cms": 32,
-      "lives": 17,
-      "parses": 103
     },
     {
       "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
@@ -112,18 +40,6 @@
       "parses": 24
     },
     {
-      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/4k.json",
-      "sources": [
-        "Lightconer/tvbox-ysc-config"
-      ],
-      "ok": true,
-      "sites": 53,
-      "new_sites": 48,
-      "new_cms": 9,
-      "lives": 2,
-      "parses": 17
-    },
-    {
       "url": "https://android.lushunming.qzz.io/json/index.json",
       "sources": [
         "youhunwl/TVAPP"
@@ -136,28 +52,28 @@
       "parses": 35
     },
     {
-      "url": "https://raw.githubusercontent.com/davidlee6628/ssr/main/BT.json",
+      "url": "https://tv.xn--yhqu5zs87a.top/",
       "sources": [
-        "davidlee6628/ssr"
+        "laoma528/awesome-zhuiju-free"
       ],
       "ok": true,
-      "sites": 32,
-      "new_sites": 32,
-      "new_cms": 26,
-      "lives": 7,
-      "parses": 103
+      "sites": 37,
+      "new_sites": 28,
+      "new_cms": 1,
+      "lives": 0,
+      "parses": 4
     },
     {
-      "url": "https://raw.githubusercontent.com/fengzhiku123/ysc-api/main/fongmi.json",
+      "url": "https://www.yingm.cc/dm/dm.json",
       "sources": [
-        "fengzhiku123/ysc-api"
+        "youhunwl/TVAPP"
       ],
       "ok": true,
-      "sites": 29,
+      "sites": 27,
       "new_sites": 27,
-      "new_cms": 3,
-      "lives": 1,
-      "parses": 0
+      "new_cms": 18,
+      "lives": 0,
+      "parses": 20
     },
     {
       "url": "https://9280.kstore.vip/newwex.json",
@@ -172,30 +88,6 @@
       "parses": 4
     },
     {
-      "url": "https://raw.githubusercontent.com/fengzhiku123/ysc-api/main/tvbox.json",
-      "sources": [
-        "fengzhiku123/ysc-api"
-      ],
-      "ok": true,
-      "sites": 34,
-      "new_sites": 11,
-      "new_cms": 3,
-      "lives": 1,
-      "parses": 4
-    },
-    {
-      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/ouge.json",
-      "sources": [
-        "Lightconer/tvbox-ysc-config"
-      ],
-      "ok": true,
-      "sites": 12,
-      "new_sites": 10,
-      "new_cms": 1,
-      "lives": 2,
-      "parses": 11
-    },
-    {
       "url": "https://9763.kstore.vip/aowu.json",
       "sources": [
         "youhunwl/TVAPP"
@@ -208,30 +100,29 @@
       "parses": 2
     },
     {
-      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/feimao.json",
+      "url": "https://xkykmovie.com/api/tvbox/config",
       "sources": [
-        "Lightconer/tvbox-ysc-config"
+        "youhunwl/TVAPP"
       ],
       "ok": true,
-      "sites": 43,
-      "new_sites": 6,
-      "new_cms": 1,
-      "lives": 1,
-      "parses": 4
+      "sites": 3,
+      "new_sites": 3,
+      "new_cms": 0,
+      "lives": 0,
+      "parses": 2
     }
   ],
   "failed_sample": [
     {
-      "url": "http://www.饭太硬.cc/tv",
+      "url": "http://肥猫.net/tv",
       "sources": [
-        "laoma528/awesome-zhuiju-free,n",
-        "多仓聚合"
+        "laoma528/awesome-zhuiju-free"
       ],
       "ok": false,
       "reason": "HTTP 0 / 非 TVBox 配置"
     },
     {
-      "url": "http://www.饭太硬.net/tv",
+      "url": "http://www.饭太硬.cc/tv",
       "sources": [
         "laoma528/awesome-zhuiju-free,n",
         "多仓聚合"
@@ -248,17 +139,18 @@
       "reason": "HTTP 0 / 非 TVBox 配置"
     },
     {
-      "url": "http://tvbox.王二小放牛娃.top",
+      "url": "http://www.饭太硬.net/tv",
       "sources": [
-        "youhunwl/TVAPP"
+        "laoma528/awesome-zhuiju-free,n",
+        "多仓聚合"
       ],
       "ok": false,
       "reason": "HTTP 0 / 非 TVBox 配置"
     },
     {
-      "url": "http://肥猫.net/tv",
+      "url": "http://tvbox.王二小放牛娃.top",
       "sources": [
-        "laoma528/awesome-zhuiju-free"
+        "youhunwl/TVAPP"
       ],
       "ok": false,
       "reason": "HTTP 0 / 非 TVBox 配置"
@@ -288,22 +180,6 @@
       "reason": "HTTP 200 / 非 TVBox 配置"
     },
     {
-      "url": "https://agit.ai/Yoursmile7/TVBox/raw/branch/master/XC.json",
-      "sources": [
-        "scovis/TVBox"
-      ],
-      "ok": false,
-      "reason": "HTTP 200 / 非 TVBox 配置"
-    },
-    {
-      "url": "http://xmbjm.fh4u.org/dc.txt",
-      "sources": [
-        "laoma528/awesome-zhuiju-free,y"
-      ],
-      "ok": false,
-      "reason": "HTTP 200 / 非 TVBox 配置"
-    },
-    {
       "url": "http://xhztv.top/4k.json",
       "sources": [
         "laoma528/awesome-zhuiju-free,y"
@@ -320,6 +196,30 @@
       "reason": "HTTP 200 / 非 TVBox 配置"
     },
     {
+      "url": "https://agit.ai/Yoursmile7/TVBox/raw/branch/master/XC.json",
+      "sources": [
+        "scovis/TVBox"
+      ],
+      "ok": false,
+      "reason": "HTTP 200 / 非 TVBox 配置"
+    },
+    {
+      "url": "http://xmbjm.fh4u.org/dc.txt",
+      "sources": [
+        "laoma528/awesome-zhuiju-free,y"
+      ],
+      "ok": false,
+      "reason": "HTTP 200 / 非 TVBox 配置"
+    },
+    {
+      "url": "http://xhww.fun:63/小米/DEMO.json",
+      "sources": [
+        "scovis/TVBox"
+      ],
+      "ok": false,
+      "reason": "HTTP 0 / 非 TVBox 配置"
+    },
+    {
       "url": "http://tv.nxog.top/m/",
       "sources": [
         "noimank多仓",
@@ -329,28 +229,29 @@
       "reason": "HTTP 403 / 非 TVBox 配置"
     },
     {
-      "url": "https://9877.kstore.space/AnotherDS/api.json",
-      "sources": [
-        "youhunwl/TVAPP"
-      ],
-      "ok": false,
-      "reason": "HTTP 404 / 非 TVBox 配置"
-    },
-    {
-      "url": "https://api.star-history.com/chart?repos=kimwang1978/collect-tv-txt&type=date&theme=dark&legend=top-left&sealed_token=FXNmlgm9_NdENxCG2-JwjPkhMx9jYs1W_TeqnV7ntDwHfEbpCiTAwedfZjMXRkOs7AsdhR2gyEpamq0JdrBCVmsYDZwPEmKDm7YhKfMfM9YIKtSSQt4iIIWwZK_qofjB1vQV2wrMbCDG7Evi3gUgK4Mx_Kea7h9QbWw-S6h4HgaTzlwH3hhDIWn8fGvJ",
-      "sources": [
-        "kimwang1978/collect-txt"
-      ],
-      "ok": false,
-      "reason": "HTTP 200 / 非 TVBox 配置"
-    },
-    {
       "url": "https://api.star-history.com/chart?repos=laoma528/awesome-zhuiju-free&type=date&theme=dark&legend=top-left&sealed_token=faNqwsSNwuTXdJnfVFBDM4nfN0XuLUYpfpLbkuc1LF9OHLD3yRD0w248UNnAH68kGnNo7B4mUJRezfCUlE8fYzc_7Kx55mQOimPzi6s8x65bGgJdyeN5Jg",
       "sources": [
         "laoma528/awesome-zhuiju-free"
       ],
       "ok": false,
       "reason": "HTTP 200 / 非 TVBox 配置"
+    },
+    {
+      "url": "http://www.lyyytv.cn/yt/yt.json",
+      "sources": [
+        "noimank多仓",
+        "多仓聚合"
+      ],
+      "ok": false,
+      "reason": "HTTP 404 / 非 TVBox 配置"
+    },
+    {
+      "url": "https://9877.kstore.space/AnotherDS/api.json",
+      "sources": [
+        "youhunwl/TVAPP"
+      ],
+      "ok": false,
+      "reason": "HTTP 404 / 非 TVBox 配置"
     },
     {
       "url": "https://api.star-history.com/chart?repos=laoma528/awesome-zhuiju-free&type=date&legend=top-left&sealed_token=faNqwsSNwuTXdJnfVFBDM4nfN0XuLUYpfpLbkuc1LF9OHLD3yRD0w248UNnAH68kGnNo7B4mUJRezfCUlE8fYzc_7Kx55mQOimPzi6s8x65bGgJdyeN5Jg",
@@ -369,21 +270,12 @@
       "reason": "HTTP 404 / 非 TVBox 配置"
     },
     {
-      "url": "https://api.star-history.com/chart?repos=kimwang1978/collect-tv-txt&type=date&legend=top-left&sealed_token=FXNmlgm9_NdENxCG2-JwjPkhMx9jYs1W_TeqnV7ntDwHfEbpCiTAwedfZjMXRkOs7AsdhR2gyEpamq0JdrBCVmsYDZwPEmKDm7YhKfMfM9YIKtSSQt4iIIWwZK_qofjB1vQV2wrMbCDG7Evi3gUgK4Mx_Kea7h9QbWw-S6h4HgaTzlwH3hhDIWn8fGvJ",
+      "url": "https://cdn.gitmirror.com/bb/xduo/libs/master/index.json",
       "sources": [
-        "kimwang1978/collect-txt"
+        "youhunwl/TVAPP"
       ],
       "ok": false,
-      "reason": "HTTP 200 / 非 TVBox 配置"
-    },
-    {
-      "url": "http://www.lyyytv.cn/yt/yt.json",
-      "sources": [
-        "noimank多仓",
-        "多仓聚合"
-      ],
-      "ok": false,
-      "reason": "HTTP 404 / 非 TVBox 配置"
+      "reason": "HTTP 0 / 非 TVBox 配置"
     }
   ]
 }
